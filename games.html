@@ -29,6 +29,25 @@ a{color:inherit;text-decoration:none}
 button{color:inherit}
 ::selection{background:var(--white);color:var(--black)}
 :focus-visible{outline:2px solid var(--white);outline-offset:4px}
+.site-header{position:fixed;z-index:10;inset:0 0 auto;width:100%;transition:transform .35s var(--ease);will-change:transform}
+.site-header.is-hidden{transform:translateY(-100%);pointer-events:none}
+.nav-wrap{width:min(calc(100% - 8vw),1680px);min-height:76px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:32px}
+.wordmark{display:inline-flex;align-items:center;gap:12px;flex:0 0 auto;line-height:0}
+.wordmark img{display:block;width:176px;height:auto}
+.wordmark-play{font-size:12px;font-weight:700;letter-spacing:.2em;line-height:1;padding-left:12px;border-left:1px solid var(--white-45)}
+.nav-links{display:flex;align-items:center;gap:36px}
+.nav-links a,.menu-button{position:relative;padding:10px 0;color:var(--white-80);font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;transition:color .25s ease}
+.nav-links a::after{position:absolute;right:0;bottom:3px;left:0;height:1px;background:var(--white);content:"";transform:scaleX(0);transform-origin:right;transition:transform .3s var(--ease)}
+.nav-links a:hover,.nav-links a[aria-current="page"]{color:var(--white)}
+.nav-links a:hover::after,.nav-links a[aria-current="page"]::after{transform:scaleX(1);transform-origin:left}
+.nav-main,.nav-util{display:flex;align-items:center;gap:36px}
+.nav-util{gap:28px}
+.nav-util a{color:var(--white-65)}
+.nav-links a.nav-join{padding:0 17px;min-height:40px;display:inline-flex;align-items:center;border:1px solid var(--white-45);border-radius:2px;color:var(--white);transition:background .25s,color .25s}
+.nav-links a.nav-join::after{display:none}
+.nav-links a.nav-join:hover{background:var(--white);color:var(--black)}
+.menu-button{display:none;padding:0;border:0;background:transparent;cursor:pointer;font-size:0;line-height:0}
+.menu-button span{display:block;width:22px;height:1px;background:var(--white-80);transition:transform .25s ease,opacity .2s ease}
 .eyebrow,.section-kicker{margin:0 0 18px;color:var(--white-65);font-size:11px;font-weight:700;letter-spacing:.20em;text-transform:uppercase}
 .az-inline-link{display:inline-flex;align-items:center;gap:16px;color:rgba(255,255,255,.92);font-size:11px;font-weight:700;letter-spacing:.11em;line-height:1.5;text-transform:uppercase;transition:gap .25s ease}
 .az-inline-link:hover{gap:22px}
@@ -39,7 +58,7 @@ button{color:inherit}
 .meta-label{color:rgba(255,255,255,.42);font-size:9px;letter-spacing:.16em;text-transform:uppercase}
 .azryon-footer{padding:46px 0 24px;border-top:1px solid var(--white-12);background:#000}
 .azryon-footer-inner{width:min(calc(100% - 64px),1240px);margin:0 auto;display:grid;grid-template-columns:minmax(225px,1.45fr) repeat(3,minmax(108px,.72fr));gap:clamp(26px,4.2vw,58px);align-items:start}
-.azryon-footer-brand img{width:152px;height:auto;display:block}
+.azryon-footer-brand img{width:128px;display:block}
 .azryon-footer-description{margin:14px 0 0;color:var(--white-45);font-size:10px;letter-spacing:.11em}
 .azryon-footer-heading{margin:4px 0 17px;color:rgba(255,255,255,.72);font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
 .azryon-footer-group ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
@@ -61,28 +80,10 @@ button{color:inherit}
 .reveal.is-visible{opacity:1;transform:none}
 @keyframes hero-rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}.reveal{opacity:1;transform:none}}
-@media (max-width:700px){.azryon-footer-inner{grid-template-columns:1fr 1fr}.azryon-footer-bottom{flex-direction:column}}
+@media (max-width:700px){.nav-wrap,.section,.azryon-footer-inner,.azryon-footer-bottom,.az-legal-footer-links{width:min(calc(100% - 40px),var(--content))}.nav-wrap{min-height:68px}.wordmark img{width:128px}.menu-button{display:flex;width:44px;height:44px;flex-direction:column;align-items:center;justify-content:center;gap:6px}.menu-button[aria-expanded="true"] span:first-child{transform:translateY(7px) rotate(45deg)}.menu-button[aria-expanded="true"] span:nth-child(2){opacity:0}.menu-button[aria-expanded="true"] span:last-child{transform:translateY(-7px) rotate(-45deg)}.nav-links{position:absolute;top:69px;right:0;left:0;display:none;flex-direction:column;align-items:stretch;gap:0;padding:10px 20px 20px;border-bottom:1px solid var(--white-22);background:var(--black)}.nav-links.is-open{display:flex}.nav-main,.nav-util{flex-direction:column;align-items:stretch;gap:0}.nav-links a{padding:17px 0;border-bottom:1px solid var(--white-12);min-height:48px}.nav-links a::after{display:none}.nav-links a.nav-join{margin-top:14px;justify-content:center}.azryon-footer-inner{grid-template-columns:1fr 1fr}.azryon-footer-bottom{flex-direction:column}}
 body.is-locked{overflow:hidden}
 body.kids-mode [data-discord],body.kids-mode a[target="_blank"],body.kids-mode footer a[href^="http"],body.kids-mode .nav-join{display:none!important}
 /* ===== Azryon Games page (scoped to .ag-page so it cannot affect the Azryon Play header/footer) ===== */
-.site-header{position: fixed; z-index: 20; inset: 0 0 auto; width: 100%; transform: translateY(0); transition: transform .35s var(--ease); will-change: transform;}
-.site-header.is-hidden{transform: translateY(-100%); pointer-events: none;}
-.nav-wrap{width: min(calc(100% - 8vw), 1680px); min-height: 76px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 32px;}
-.wordmark{display: inline-flex; align-items: center; flex: 0 0 auto; line-height: 0; white-space: nowrap;}
-.wordmark img{display: block; width: 176px; height: auto; object-fit: contain;}
-.nav-right{display: flex; align-items: center; gap: 28px;}
-.nav-links{display: flex; align-items: center; gap: 36px;}
-.nav-links a{position: relative; padding: 10px 0; color: var(--white-80); font-size: 12px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; transition: color .25s ease;}
-.nav-links a::after{position: absolute; right: 0; bottom: 3px; left: 0; height: 1px; background: var(--white); content: ""; transform: scaleX(0); transform-origin: right; transition: transform .3s var(--ease);}
-.nav-links a:hover, .nav-links a[aria-current="page"]{color: var(--white);}
-.nav-links a:hover::after{transform: scaleX(1); transform-origin: left;}
-.nav-company{color: var(--white-65); font-size: 11px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; white-space: nowrap; transition: color .25s ease;}
-.nav-company:hover{color: var(--white);}
-.menu-button{display: none; width: 44px; height: 44px; flex: 0 0 44px; flex-direction: column; align-items: center; justify-content: center; gap: 6px; padding: 0; border: 0; background: transparent; cursor: pointer;}
-.menu-button span{display: block; width: 22px; height: 1px; background: var(--white-80); transition: transform .25s ease, opacity .2s ease;}
-.menu-button[aria-expanded="true"] span:first-child{transform: translateY(7px) rotate(45deg);}
-.menu-button[aria-expanded="true"] span:nth-child(2){opacity: 0;}
-.menu-button[aria-expanded="true"] span:last-child{transform: translateY(-7px) rotate(-45deg);}
 .ag-page .hero{position: relative; display: flex; min-height: 720px; min-height: 100svh; align-items: center; overflow: hidden; isolation: isolate; border-bottom: 1px solid var(--white-12); background: var(--black);}
 .ag-page .hero-visual{position: absolute; z-index: 0; top: 0; right: 0; bottom: 0; width: min(82vw, 1400px); overflow: hidden; background: var(--black); pointer-events: none;}
 .ag-page .hero-visual img{display: block; width: 100%; height: 100%; object-fit: cover; object-position: 54% center; opacity: .98; transform: scale(.98);}
@@ -161,7 +162,7 @@ body.kids-mode [data-discord],body.kids-mode a[target="_blank"],body.kids-mode f
 .ag-page .reveal.is-visible{opacity: 1; transform: translateY(0);}
 @keyframes hero-rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
 @media (max-width: 1100px){.ag-page .hero-visual{width: 88vw;}.ag-page .game-grid{grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px;}.ag-page .game-content h3{font-size: 22px;}.ag-page .statement-inner{gap: 36px;}}
-@media (max-width: 700px){.nav-wrap, .ag-page .section, .ag-page .statement-inner, .ag-page .site-footer{width: min(calc(100% - 40px), var(--content));}.ag-page .hero-inner{width: min(calc(100% - 40px), var(--content));}.nav-wrap{min-height: 68px;}.wordmark img{width: 147px; height: auto;}.nav-right{gap: 0;}.nav-company{display: none;}.menu-button{display: flex; width: 44px; height: 44px; flex: 0 0 44px;}.nav-links{position: absolute; top: 69px; right: 0; left: 0; display: none; align-items: stretch; gap: 0; padding: 10px 20px 20px; border-bottom: 1px solid var(--white-22); background: var(--black);}.nav-links.is-open{display: flex; flex-direction: column;}.nav-links a{padding: 17px 0; border-bottom: 1px solid var(--white-12);}.nav-links a::after{display: none;}.ag-page .hero{min-height: 640px; min-height: 100svh;}.ag-page .hero-visual{width: 100vw; opacity: .8;}.ag-page .hero-visual img{object-position: 59% center;}.ag-page .hero::before{background: linear-gradient(90deg, rgba(0,0,0,.93) 0%, rgba(0,0,0,.72) 30%, rgba(0,0,0,.34) 57%, rgba(0,0,0,.08) 100%);}.ag-page .hero-inner{padding: 150px 0 72px;}.ag-page .hero-title{font-size: clamp(34px, 9vw, 42px); line-height: 1.06;}.ag-page .hero-subtitle{max-width: 360px; margin-top: 16px; font-size: 12px; line-height: 1.5;}.ag-page .hero-mobile-break{display: block;}.ag-page .hero-desktop-break{display: none;}.ag-page .hero-bottom{flex-wrap: wrap; gap: 10px 12px;}.ag-page .text-link{min-height: 40px; padding: 9px 11px; font-size: 10px;}.ag-page .hero-caption{right: 18px; bottom: 20px; font-size: 6px; letter-spacing: .12em;}.ag-page .hero-bottom{margin-top: 24px;}.ag-page .section{padding: 84px 0 92px;}.ag-page .section-head{grid-template-columns: 1fr; gap: 23px; margin-bottom: 30px;}.ag-page h2{font-size: clamp(34px, 9vw, 38px); line-height: 1.06;}.ag-page .section-intro{margin: 0; font-size: 13px;}.ag-page .library-toolbar{align-items: flex-end; margin-bottom: 14px;}.ag-page .collection-count{font-size: 8px;}.ag-page .search{width: min(180px, 48vw);}.ag-page .search input{font-size: 10px;}.ag-page .game-grid{grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 11px;}.ag-page .game-content{padding: 11px 11px 10px;}.ag-page .game-card-topline{flex-wrap: wrap; gap: 4px; font-size: 7px;}.ag-page .game-content h3{font-size: 17px;}.ag-page .game-content p{min-height: 56px; font-size: 11px; line-height: 1.55;}.ag-page .game-tag{display: none;}.ag-page .play-link{font-size: 8px;}.ag-page .game-art-label, .ag-page .game-number{top: 7px; font-size: 7px;}.ag-page .game-art-label{left: 7px;}.ag-page .game-number{right: 7px;}.ag-page .statement-inner{grid-template-columns: 1fr; gap: 24px; padding: 76px 0 82px;}.ag-page .statement-label{margin-bottom: 16px;}.ag-page .statement-copy h2{font-size: clamp(34px, 8.8vw, 42px);}.ag-page .statement-copy p{font-size: 12px;}.ag-page .game-modal{padding: 8px;}.ag-page .game-modal-panel{max-height: calc(100svh - 16px);}.ag-page .modal-head{min-height: 48px; padding: 7px 9px 7px 12px;}.ag-page .modal-actions{gap: 6px;}.ag-page .modal-action{font-size: 8px;}.ag-page .frame-wrap{height: calc(100svh - 118px); min-height: 180px;}.ag-page .modal-foot{font-size: 8px;}}
+@media (max-width: 700px){.ag-page .hero-inner{width: min(calc(100% - 40px), var(--content));}.ag-page .hero{min-height: 640px; min-height: 100svh;}.ag-page .hero-visual{width: 100vw; opacity: .8;}.ag-page .hero-visual img{object-position: 59% center;}.ag-page .hero::before{background: linear-gradient(90deg, rgba(0,0,0,.93) 0%, rgba(0,0,0,.72) 30%, rgba(0,0,0,.34) 57%, rgba(0,0,0,.08) 100%);}.ag-page .hero-inner{padding: 150px 0 72px;}.ag-page .hero-title{font-size: clamp(34px, 9vw, 42px); line-height: 1.06;}.ag-page .hero-subtitle{max-width: 360px; margin-top: 16px; font-size: 12px; line-height: 1.5;}.ag-page .hero-mobile-break{display: block;}.ag-page .hero-desktop-break{display: none;}.ag-page .hero-bottom{flex-wrap: wrap; gap: 10px 12px;}.ag-page .text-link{min-height: 40px; padding: 9px 11px; font-size: 10px;}.ag-page .hero-caption{right: 18px; bottom: 20px; font-size: 6px; letter-spacing: .12em;}.ag-page .hero-bottom{margin-top: 24px;}.ag-page .section{padding: 84px 0 92px;}.ag-page .section-head{grid-template-columns: 1fr; gap: 23px; margin-bottom: 30px;}.ag-page h2{font-size: clamp(34px, 9vw, 38px); line-height: 1.06;}.ag-page .section-intro{margin: 0; font-size: 13px;}.ag-page .library-toolbar{align-items: flex-end; margin-bottom: 14px;}.ag-page .collection-count{font-size: 8px;}.ag-page .search{width: min(180px, 48vw);}.ag-page .search input{font-size: 10px;}.ag-page .game-grid{grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 11px;}.ag-page .game-content{padding: 11px 11px 10px;}.ag-page .game-card-topline{flex-wrap: wrap; gap: 4px; font-size: 7px;}.ag-page .game-content h3{font-size: 17px;}.ag-page .game-content p{min-height: 56px; font-size: 11px; line-height: 1.55;}.ag-page .game-tag{display: none;}.ag-page .play-link{font-size: 8px;}.ag-page .game-art-label, .ag-page .game-number{top: 7px; font-size: 7px;}.ag-page .game-art-label{left: 7px;}.ag-page .game-number{right: 7px;}.ag-page .statement-inner{grid-template-columns: 1fr; gap: 24px; padding: 76px 0 82px;}.ag-page .statement-label{margin-bottom: 16px;}.ag-page .statement-copy h2{font-size: clamp(34px, 8.8vw, 42px);}.ag-page .statement-copy p{font-size: 12px;}.ag-page .game-modal{padding: 8px;}.ag-page .game-modal-panel{max-height: calc(100svh - 16px);}.ag-page .modal-head{min-height: 48px; padding: 7px 9px 7px 12px;}.ag-page .modal-actions{gap: 6px;}.ag-page .modal-action{font-size: 8px;}.ag-page .frame-wrap{height: calc(100svh - 118px); min-height: 180px;}.ag-page .modal-foot{font-size: 8px;}}
 @media (max-width: 430px){.ag-page .game-grid{grid-template-columns: 1fr; gap: 14px;}.ag-page .game-content p{min-height: 0;}.ag-page .game-tag{display: block;}}
 @media (prefers-reduced-motion: reduce){.ag-page .reveal{opacity: 1; transform: none;}.ag-page .hero-title, .ag-page .hero-subtitle, .ag-page .hero-bottom{opacity: 1; transform: none; animation: none !important;}}
 .ag-page .hero{background: #000;}
@@ -295,8 +296,6 @@ body.kids-mode [data-discord],body.kids-mode a[target="_blank"],body.kids-mode f
 .ag-page .hero .hero-video-shell{position: absolute; inset: 0; overflow: hidden;}
 .ag-page .hero .hero-video{object-position: 66% center; transform: scale(1.015); filter: saturate(.78) brightness(.76) contrast(1.10);}
 @media (max-width: 720px){.ag-page .hero{min-height: 100svh;}.ag-page .hero .hero-video{object-position: 68% 50%; transform: none; filter: saturate(.85) brightness(.9) contrast(1.08);}.ag-page .hero::before{background: linear-gradient(0deg, #000 0%, rgba(0,0,0,.82) 22%, rgba(0,0,0,.4) 42%, rgba(0,0,0,0) 66%), linear-gradient(90deg, rgba(0,0,0,.45) 0%, rgba(0,0,0,0) 62%);}.ag-page .hero::after{background: none;}.ag-page .hero-inner{padding: 0 0 12svh; align-self: flex-end; width: calc(100% - 40px);}.ag-page .hero{align-items: flex-end;}.ag-page .eyebrow{margin-bottom: 16px; font-size: 9px; letter-spacing: .16em;}.ag-page .eyebrow::before{width: 22px;}.ag-page .hero-title{font-size: clamp(30px, 8.6vw, 36px); line-height: 1.06;}.ag-page .hero-subtitle{max-width: 320px; margin-top: 14px; font-size: 13px; line-height: 1.6;}.ag-page .hero-caption{display: none;}.ag-page h2{font-size: clamp(28px, 8vw, 34px); line-height: 1.05;}.ag-page #games h2, .ag-page .world h2, .ag-page .block h2{font-size: clamp(28px, 8vw, 34px);}.ag-page #games.section{padding: 60px 20px 64px;}.ag-page #games .section-head, .ag-page .block-head{gap: 12px; margin-bottom: 26px;}.ag-page .section-kicker, .ag-page .world-label{font-size: 9px; letter-spacing: .18em; margin-bottom: 14px;}.ag-page #games .section-intro, .ag-page .block-head .section-intro{font-size: 13px; line-height: 1.7;}.ag-page #games .library-toolbar{margin-bottom: 22px; padding-bottom: 12px;}.ag-page #games .game-grid{gap: 0;}.ag-page #games .game-card{display: grid; grid-template-columns: 124px minmax(0, 1fr); gap: 16px; align-items: center; padding: 16px 0; border-top: 1px solid rgba(255,255,255,.1);}.ag-page #games .game-card:last-child{border-bottom: 1px solid rgba(255,255,255,.1);}.ag-page #games .game-art{aspect-ratio: 1 / 1; border-radius: 8px;}.ag-page #games .game-number, .ag-page #games .game-art .play-cue{display: none;}.ag-page #games .game-content{padding: 0;}.ag-page #games .game-card-topline{margin-bottom: 6px; font-size: 8px; letter-spacing: .14em;}.ag-page #games .game-platform{display: none;}.ag-page #games .game-content h3{font-size: 19px;}.ag-page #games .game-content p{margin-top: 5px; font-size: 12px; line-height: 1.55; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;}.ag-page #games .play-link{margin-top: 10px; font-size: 9px;}.ag-page .block{padding: 56px 0;}.ag-page .steps{border-top: 1px solid rgba(255,255,255,.12);}.ag-page .step, .ag-page .step + .step{display: grid; grid-template-columns: 28px minmax(0, 1fr); column-gap: 16px; align-items: start; padding: 18px 0; border-top: 0; border-bottom: 1px solid rgba(255,255,255,.1);}.ag-page .step-num{display: none;}.ag-page .step svg{grid-row: 1 / span 2; width: 24px; height: 24px; margin: 2px 0 0;}.ag-page .step h3{margin: 0 0 4px; font-size: 16px;}.ag-page .step p{font-size: 12.5px; line-height: 1.6;}.ag-page .world-inner{padding: 60px 0 56px;}.ag-page .world-top{gap: 18px;}.ag-page .world-copy p{font-size: 13px; line-height: 1.75;}.ag-page .world-cta{margin-top: 20px; padding: 11px 18px; font-size: 10px;}.ag-page .world-pillars{grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 34px; border-radius: 12px;}.ag-page .pillar{padding: 18px 16px 20px;}.ag-page .pillar-num{display: none;}.ag-page .pillar svg{width: 22px; height: 22px; margin-bottom: 12px;}.ag-page .pillar h3{font-size: 13px; letter-spacing: .06em; margin-bottom: 6px;}.ag-page .pillar p{font-size: 11.5px; line-height: 1.55;}.ag-page .world-stats{display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 28px; padding-top: 20px;}.ag-page .world-stats div{flex-direction: column; align-items: flex-start; gap: 4px;}.ag-page .world-stats b{font-size: 20px;}.ag-page .world-stats span{font-size: 8px; letter-spacing: .14em;}.ag-page .faq{gap: 0;}.ag-page .faq-item summary{font-size: 14.5px; padding: 17px 0; gap: 16px;}.ag-page .faq-item p{font-size: 13px; line-height: 1.7; padding-bottom: 18px;}}
-.skip-link{position: fixed; z-index: 200; top: 10px; left: 10px; padding: 10px 14px; background: #fff; color: #000; font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; transform: translateY(-200%); transition: transform .2s ease;}
-.skip-link:focus{transform: none;}
 .ag-page #games .play-link{display: inline-flex; align-items: center; gap: 10px; height: 38px; margin-top: 18px; padding: 0 18px 0 15px; border: 1px solid rgba(255,255,255,.3); border-radius: 999px; background: #000; color: #fff; box-shadow: none; font-size: 10px; font-weight: 700; letter-spacing: .16em; line-height: 1; transition: background .3s ease, color .3s ease, border-color .3s ease, gap .3s var(--ease);}
 .ag-page #games .play-link::before{content: ""; width: 8px; height: 10px; background: currentColor; clip-path: polygon(0 0, 100% 50%, 0 100%);}
 .ag-page #games .play-link span{display: none;}
@@ -333,25 +332,13 @@ body.kids-mode [data-discord],body.kids-mode a[target="_blank"],body.kids-mode f
 </style>
 </head>
 <body>
-<a class="skip-link" href="#top">Skip to content</a>
-  <header class="site-header">
-    <div class="nav-wrap">
-      <a class="wordmark" href="#top" aria-label="Azryon Games home">
-        <img src="./assets/azryon-games/azryon-games-logo.png" alt="AZRYON GAMES" width="1400" height="275" decoding="async">
-      </a>
-      <div class="nav-right">
-        <nav class="nav-links" id="primary-navigation" aria-label="Main navigation">
-          <a href="#top">Home</a>
-          <a href="#games" aria-current="page">Games</a>
-          <a href="#about">About</a>
-          <a href="./index.html">Azryon Play</a>
-        </nav>
-        <button class="menu-button" id="menu-button" type="button" aria-label="Open navigation" aria-controls="primary-navigation" aria-expanded="false">
-          <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
-        </button>
-      </div>
-    </div>
-  </header>
+<header class="site-header"><div class="nav-wrap">
+<a class="wordmark" href="./games.html" aria-label="AZRYON GAMES home"><img src="./assets/azryon-games/azryon-games-logo.png" alt="AZRYON GAMES" width="1400" height="275"/></a>
+<button class="menu-button" type="button" aria-controls="primary-navigation" aria-expanded="false" aria-label="Open navigation"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
+<nav class="nav-links" id="primary-navigation" aria-label="Main navigation">
+<div class="nav-main"><a href="./games.html" aria-current="page">Games</a><a href="./simulators.html">Simulators</a><a href="./immersive.html">Immersive</a><a href="./watch.html">Watch</a></div>
+<div class="nav-util"><a class="nav-join" data-discord href="#">Join Community</a></div>
+</nav></div></header>
 <main id="top" class="ag-page" tabindex="-1">
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-video-shell" aria-hidden="true">
@@ -666,15 +653,22 @@ body.kids-mode [data-discord],body.kids-mode a[target="_blank"],body.kids-mode f
   waitlistEndpoint:null, // INTEGRATION POINT: POST email here (Mailchimp, Formspree, etc.)
   analytics:null // ANALYTICS PLACEHOLDER: load only after consent
 };
-(function(){document.querySelectorAll('[data-discord]').forEach(function(a){a.href=window.AZ_CONFIG.discordInvite;a.target='_blank';a.rel='noopener noreferrer'});})();
+(function(){var C=window.AZ_CONFIG;
+document.querySelectorAll('[data-discord]').forEach(function(a){a.href=C.discordInvite;a.target='_blank';a.rel='noopener noreferrer'});
+// Nav behaviour copied from azryon.com
+var hd=document.querySelector('.site-header'),mb=document.querySelector('.menu-button'),nav=document.querySelector('.nav-links');
+function closeM(){nav.classList.remove('is-open');mb.setAttribute('aria-expanded','false');mb.setAttribute('aria-label','Open navigation')}
+mb.addEventListener('click',function(){var o=nav.classList.toggle('is-open');mb.setAttribute('aria-expanded',String(o));mb.setAttribute('aria-label',o?'Close navigation':'Open navigation')});
+nav.querySelectorAll('a').forEach(function(l){l.addEventListener('click',closeM)});
+var py=scrollY,pend=false;
+addEventListener('scroll',function(){if(pend)return;pend=true;requestAnimationFrame(function(){var y=scrollY,d=y-py;if(y<=8)hd.classList.remove('is-hidden');else if(d>0){hd.classList.add('is-hidden');closeM()}else if(d<0)hd.classList.remove('is-hidden');py=y;pend=false})},{passive:true});
+document.getElementById('year').textContent=new Date().getFullYear();
+})();
 </script>
 <script>
 (() => {
 
     (() => {
-      const header = document.querySelector('.site-header');
-      const menuButton = document.getElementById('menu-button');
-      const navigation = document.getElementById('primary-navigation');
       const cards = [...document.querySelectorAll('.game-card')];
       const search = document.getElementById('game-search');
       const count = document.getElementById('game-count');
@@ -688,8 +682,6 @@ body.kids-mode [data-discord],body.kids-mode a[target="_blank"],body.kids-mode f
       const externalLink = document.getElementById('open-external');
       const fullscreenButton = document.getElementById('fullscreen-game');
       let lastFocused = null;
-      let previousScrollY = window.scrollY;
-      let scrollPending = false;
 
 
             const featImg = document.getElementById('feature-img');
@@ -744,34 +736,6 @@ body.kids-mode [data-discord],body.kids-mode a[target="_blank"],body.kids-mode f
         if (reducedMotion.addEventListener) reducedMotion.addEventListener('change', syncHeroVideo);
         syncHeroVideo();
       }
-
-      function closeMobileMenu() {
-        navigation.classList.remove('is-open');
-        menuButton.setAttribute('aria-expanded', 'false');
-        menuButton.setAttribute('aria-label', 'Open navigation');
-      }
-      menuButton.addEventListener('click', () => {
-        const isOpen = navigation.classList.toggle('is-open');
-        menuButton.setAttribute('aria-expanded', String(isOpen));
-        menuButton.setAttribute('aria-label', isOpen ? 'Close navigation' : 'Open navigation');
-      });
-      navigation.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMobileMenu));
-
-      window.addEventListener('scroll', () => {
-        if (scrollPending) return;
-        scrollPending = true;
-        window.requestAnimationFrame(() => {
-          const currentY = window.scrollY;
-          const delta = currentY - previousScrollY;
-          if (currentY <= 8 || delta < 0) header.classList.remove('is-hidden');
-          else if (delta > 0) {
-            header.classList.add('is-hidden');
-            closeMobileMenu();
-          }
-          previousScrollY = currentY;
-          scrollPending = false;
-        });
-      }, { passive: true });
 
       search.addEventListener('input', () => {
         const query = search.value.trim().toLowerCase();
@@ -870,7 +834,6 @@ body.kids-mode [data-discord],body.kids-mode a[target="_blank"],body.kids-mode f
         if (fullscreenResult && typeof fullscreenResult.catch === 'function') fullscreenResult.catch(() => {});
       });
 
-      document.getElementById('year').textContent = new Date().getFullYear();
 
       const revealItems = document.querySelectorAll('.reveal');
       if ('IntersectionObserver' in window) {

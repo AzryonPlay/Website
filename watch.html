@@ -45,7 +45,7 @@ button{color:inherit}
 .nav-util{gap:28px}
 .nav-util a{color:var(--white-65)}
 .nav-links a.nav-join{padding:0 17px;min-height:40px;display:inline-flex;align-items:center;border:1px solid var(--white-45);border-radius:2px;color:var(--white);transition:background .25s,color .25s}
-.nav-links a.nav-join::after{display:none}.nav-links a.nav-back{color:var(--white-65);padding-right:28px;margin-right:-8px;border-right:1px solid var(--white-22)}.nav-links a.nav-back::after{display:none}.nav-links a.nav-back:hover{color:var(--white)}@media (max-width:700px){.nav-links a.nav-back{padding:17px 0;margin-right:0;border-right:0;border-bottom:1px solid var(--white-12)}}
+.nav-links a.nav-join::after{display:none}
 .nav-links a.nav-join:hover{background:var(--white);color:var(--black)}
 .menu-button{display:none;padding:0;border:0;background:transparent;cursor:pointer;font-size:0;line-height:0}
 .menu-button span{display:block;width:22px;height:1px;background:var(--white-80);transition:transform .25s ease,opacity .2s ease}
@@ -57,18 +57,6 @@ button{color:inherit}
 .az-outline-button{border-color:rgba(255,255,255,.42);color:#fff;background:transparent}
 .az-outline-button:hover{border-color:#fff;background:var(--white-07)}
 .meta-label{color:rgba(255,255,255,.42);font-size:9px;letter-spacing:.16em;text-transform:uppercase}
-.azryon-footer{padding:46px 0 24px;border-top:1px solid var(--white-12);background:#000}
-.azryon-footer-inner{width:min(calc(100% - 64px),1240px);margin:0 auto;display:grid;grid-template-columns:minmax(225px,1.45fr) repeat(3,minmax(108px,.72fr));gap:clamp(26px,4.2vw,58px);align-items:start}
-.azryon-footer-brand img{width:152px;height:auto;display:block}
-.azryon-footer-description{margin:14px 0 0;color:var(--white-45);font-size:10px;letter-spacing:.11em}
-.azryon-footer-heading{margin:4px 0 17px;color:rgba(255,255,255,.72);font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
-.azryon-footer-group ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
-.azryon-footer-group a{display:inline-flex;gap:7px;color:rgba(255,255,255,.72);font-size:11px;line-height:1.6}
-.azryon-footer-group a:hover{color:#fff}
-.azryon-footer-bottom{width:min(calc(100% - 64px),1240px);margin:48px auto 0;padding-top:18px;border-top:1px solid rgba(255,255,255,.10);display:flex;justify-content:space-between;gap:16px 24px;color:rgba(255,255,255,.35);font-size:8px;letter-spacing:.13em;line-height:1.7;text-transform:uppercase}
-.az-legal-footer-links{width:min(calc(100% - 64px),1240px);margin:14px auto 0;display:flex;flex-wrap:wrap;gap:8px 22px}
-.az-legal-footer-links a,.az-legal-footer-links button{padding:0;border:0;background:none;cursor:pointer;color:rgba(255,255,255,.45);font-size:8px;letter-spacing:.13em;text-transform:uppercase}
-.az-legal-footer-links a:hover,.az-legal-footer-links button:hover{color:#fff}
 .az-cookie-banner{position:fixed;z-index:40;left:20px;right:20px;bottom:20px;max-width:440px;padding:22px;background:#000;border:1px solid var(--white-22)}
 .az-cookie-banner[hidden]{display:none}
 .az-cookie-banner__eyebrow{margin:0 0 8px;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--white-65)}
@@ -344,6 +332,24 @@ body.kids-mode [data-discord],body.kids-mode a[target="_blank"],body.kids-mode f
 @media (max-width:900px){.ag-page #games .game-grid.cols-3{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:720px){.ag-page #games .game-grid.cols-2,.ag-page #games .game-grid.cols-3{grid-template-columns:1fr}}
 
+.azf{padding:56px 0 28px;border-top:1px solid var(--white-12);background:#000}
+.azf-wrap{width:min(calc(100% - 64px),1240px);margin:0 auto}
+.azf-main{display:grid;grid-template-columns:minmax(225px,1.45fr) repeat(3,minmax(108px,.72fr));gap:clamp(26px,4.2vw,58px);padding-top:0;align-items:start}
+.azf-brand img{display:block;width:152px;height:auto}
+.azf-brand p{margin:14px 0 0;color:var(--white-45);font-size:10px;letter-spacing:.11em}
+.azf-col h2{margin:4px 0 17px;color:rgba(255,255,255,.72);font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.azf-col ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.azf-col a{display:inline-flex;gap:7px;color:rgba(255,255,255,.62);font-size:12px;line-height:1.6;transition:color .25s}
+.azf-col a:hover,.azf-col a[aria-current="page"]{color:#fff}
+.azf-bottom{margin-top:52px;padding-top:18px;border-top:1px solid rgba(255,255,255,.10);display:flex;justify-content:space-between;gap:16px 24px;color:rgba(255,255,255,.35);font-size:9px;letter-spacing:.13em;line-height:1.7;text-transform:uppercase}
+.azf-legal{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px 22px}
+.azf-legal a,.azf-legal button{padding:0;border:0;background:none;cursor:pointer;color:rgba(255,255,255,.45);font:inherit;font-size:9px;letter-spacing:.13em;text-transform:uppercase;transition:color .25s}
+.azf-legal a:hover,.azf-legal button:hover{color:#fff}
+@media (max-width:700px){.azf{padding:40px 0 24px}.azf-wrap{width:min(calc(100% - 40px),var(--content))}.azf-main{grid-template-columns:1fr 1fr;padding-top:0}.azf-brand{grid-column:1/-1}.azf-bottom{flex-direction:column;margin-top:40px}}
+.hero-bg-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:66% center;z-index:0;opacity:0;transition:opacity 1.2s ease;pointer-events:none;background:#000;filter:saturate(.8) brightness(.72) contrast(1.08)}
+.hero-bg-video.is-live{opacity:.95}.hero-canvas{transition:opacity .8s ease}
+main:not(.ag-page) .hero.vid-live::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,#000 0%,rgba(0,0,0,.86) 28%,rgba(0,0,0,.45) 55%,rgba(0,0,0,.18) 100%),linear-gradient(0deg,#000 0%,transparent 22%)}
+@media (max-width:700px){.hero-bg-video{object-position:60% center;filter:saturate(.7) brightness(.55) contrast(1.08)}}
 </style>
 </head>
 <body>
@@ -351,11 +357,10 @@ body.kids-mode [data-discord],body.kids-mode a[target="_blank"],body.kids-mode f
 <a class="wordmark" href="./watch.html" aria-label="AZRYON WATCH home"><img src="./assets/azryon-watch-logo.png" alt="AZRYON WATCH" width="1400" height="275"/></a>
 <button class="menu-button" type="button" aria-controls="primary-navigation" aria-expanded="false" aria-label="Open navigation"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
 <nav class="nav-links" id="primary-navigation" aria-label="Main navigation">
-<div class="nav-main"><a class="nav-back" href="./index.html">← Azryon Play</a><a href="./games.html">Games</a><a href="./simulators.html">Simulators</a><a href="./immersive.html">Immersive</a><a href="./watch.html" aria-current="page">Watch</a></div>
-<div class="nav-util"><a class="nav-join" data-discord href="#">Join Community</a></div>
+<div class="nav-main"><a href="./index.html">Home</a><a href="./games.html">Games</a><a href="./simulators.html">Simulators</a><a href="./immersive.html">Immersive</a><a href="./watch.html" aria-current="page">Watch</a></div>
 </nav></div></header>
 <main id="top" class="ag-page" tabindex="-1">
-<section class="hero" aria-labelledby="hero-title"><canvas class="hero-canvas" aria-hidden="true"></canvas>
+<section class="hero" aria-labelledby="hero-title"><video class="hero-bg-video" data-src="./assets/video/watch-hero.mp4" muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1" disablepictureinpicture></video><canvas class="hero-canvas" aria-hidden="true"></canvas>
 <div class="hero-inner"><p class="eyebrow">AZRYON PLAY / WATCH</p><h1 class="hero-title" id="hero-title">Watch the<span>universe.</span></h1><p class="hero-subtitle">Films and documentaries about space, science and technology.<br class="hero-desktop-break"> Coming soon.</p><div class="hero-bottom"><a class="text-link" href="#games">See what is coming <span aria-hidden="true">→</span></a></div></div>
 <span class="hero-caption" aria-hidden="true">FILMS / DOCUMENTARIES / EXPLAINERS / MISSION RECAPS</span></section>
 <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>Films</span><i></i><span>Documentaries</span><i></i><span>Explainers</span><i></i><span>Mission recaps</span><i></i><span>Films</span><i></i><span>Documentaries</span><i></i><span>Explainers</span><i></i><span>Mission recaps</span><i></i><span>Films</span><i></i><span>Documentaries</span><i></i><span>Explainers</span><i></i><span>Mission recaps</span><i></i><span>Films</span><i></i><span>Documentaries</span><i></i><span>Explainers</span><i></i><span>Mission recaps</span><i></i></div></div>
@@ -366,15 +371,17 @@ body.kids-mode [data-discord],body.kids-mode a[target="_blank"],body.kids-mode f
 <section class="world" id="about" aria-labelledby="about-title"><div class="world-inner"><div class="world-top"><div class="reveal"><p class="world-label">A world by AZRYON</p><h2 id="about-title">Think beyond.<br><span>Build forward.</span></h2></div><div class="world-copy reveal"><p>Azryon Play is part of AZRYON, a group working across Space, Super Intelligence, Robotics and Investments.</p><a class="world-cta" href="https://azryon.com/" target="_blank" rel="noopener">Discover AZRYON <span aria-hidden="true">↗</span></a></div></div></div></section>
 <section class="cta-wrap" aria-labelledby="cta-title"><div class="block cta reveal"><h2 id="cta-title">Hear about it<br><span>first.</span></h2><a class="world-cta" data-discord href="#">Join Community <span aria-hidden="true">↗</span></a></div></section>
 </main>
-<footer class="azryon-footer" aria-label="AZRYON PLAY site footer">
-<div class="azryon-footer-inner">
-<div><a class="azryon-footer-brand" href="./watch.html" aria-label="AZRYON WATCH home"><img src="./assets/azryon-watch-logo.png" alt="AZRYON WATCH" loading="lazy" width="1400" height="275"/></a><p class="azryon-footer-description">PLAY · SPACE · SCIENCE · TECHNOLOGY</p></div>
-<nav class="azryon-footer-group" aria-label="Explore"><h2 class="azryon-footer-heading">Explore</h2><ul><li><a href="./index.html">← Azryon Play</a></li><li><a href="./games.html">Games</a></li><li><a href="./simulators.html">Simulators</a></li><li><a href="./immersive.html">Immersive</a></li><li><a href="./watch.html">Watch</a></li></ul></nav>
-<nav class="azryon-footer-group" aria-label="Azryon Play"><h2 class="azryon-footer-heading">Play</h2><ul><li><a href="./community.html">Community</a></li><li><a href="./about.html">About</a></li><li><a href="./faq.html">FAQ</a></li></ul></nav>
-<nav class="azryon-footer-group" aria-label="AZRYON"><h2 class="azryon-footer-heading">AZRYON</h2><ul><li><a href="https://azryon.com/" rel="noopener">azryon.com <span aria-hidden="true">↗</span></a></li><li><a href="mailto:contact@azryon.com">contact@azryon.com</a></li></ul></nav>
+<footer class="azf" aria-label="AZRYON PLAY site footer">
+<div class="azf-wrap">
+<div class="azf-main">
+<div class="azf-brand"><a href="./watch.html" aria-label="AZRYON WATCH home"><img src="./assets/azryon-watch-logo.png" alt="AZRYON WATCH" loading="lazy" width="1400" height="275"/></a><p>PART OF AZRYON PLAY</p></div>
+<nav class="azf-col" aria-label="Explore"><h2>Explore</h2><ul><li><a href="./index.html">Home</a></li><li><a href="./games.html">Games</a></li><li><a href="./simulators.html">Simulators</a></li><li><a href="./immersive.html">Immersive</a></li><li><a href="./watch.html" aria-current="page">Watch</a></li></ul></nav>
+<nav class="azf-col" aria-label="Azryon Play"><h2>Play</h2><ul><li><a href="./community.html">Community</a></li><li><a href="./about.html">About</a></li><li><a href="./faq.html">FAQ</a></li></ul></nav>
+<nav class="azf-col" aria-label="AZRYON"><h2>AZRYON</h2><ul><li><a href="https://azryon.com/" rel="noopener">azryon.com <span aria-hidden="true">↗</span></a></li><li><a href="mailto:contact@azryon.com">contact@azryon.com</a></li></ul></nav>
 </div>
-<div class="azryon-footer-bottom"><span>© <span id="year">2026</span> AZRYON LLC. ALL RIGHTS RESERVED.</span><span>THINK BEYOND. BUILD FORWARD.</span></div>
-<nav class="az-legal-footer-links" aria-label="Legal and privacy"><a href="./privacy-policy.html">Privacy Policy</a><a href="./terms.html">Terms of Use</a><a href="./cookie-policy.html">Cookie Policy</a><button type="button" data-az-cookie-settings>Cookie Settings</button></nav>
+<div class="azf-bottom"><span>© <span id="year">2026</span> AZRYON LLC. ALL RIGHTS RESERVED.</span><span>THINK BEYOND. BUILD FORWARD.</span></div>
+<nav class="azf-legal" aria-label="Legal and privacy"><a href="./privacy-policy.html">Privacy Policy</a><a href="./terms.html">Terms of Use</a><a href="./cookie-policy.html">Cookie Policy</a><button type="button" data-az-cookie-settings>Cookie Settings</button></nav>
+</div>
 </footer>
 <div class="ag-page" id="ag-modal-root">
 <div class="game-modal" id="game-modal" aria-hidden="true">
@@ -440,48 +447,37 @@ document.getElementById('year').textContent=new Date().getFullYear();
   else items.forEach(i=>i.classList.add('is-visible'));
 })();
 </script>
-<script>/* Live space hero: parallax starfield drifting from a vanishing point, soft nebula glow, rare shooting stars.
-   Pure canvas, no assets, no licences. Pauses off-screen / hidden tab, static when reduced-motion. */
+<script>/* Watch hero: projector beam with drifting dust, anamorphic flare and a slow film strip. Pure canvas, no assets or licences. Pauses off-screen/hidden, static when reduced-motion. */
 (function(){
 var cv=document.querySelector('.hero-canvas');if(!cv)return;
-var cx=cv.getContext('2d'),W,H,dpr,stars=[],shoot=null,run=false,raf,t0=performance.now();
-var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-function size(){dpr=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);
- var n=W<700?110:220;stars=[];for(var i=0;i<n;i++)stars.push(mk(true))}
-function mk(init){return{x:(Math.random()-.5)*2,y:(Math.random()-.5)*2,z:init?Math.random():1,s:Math.random()*1.2+.3}}
-function frame(now){
- var t=(now-t0)/1000;cx.clearRect(0,0,W,H);
- // nebula glows (very subtle, monochrome-cool to match the black brand)
- var g=cx.createRadialGradient(W*(.72+Math.sin(t*.07)*.03),H*(.45+Math.cos(t*.05)*.04),0,W*.72,H*.45,Math.max(W,H)*.5);
- g.addColorStop(0,'rgba(120,150,255,.13)');g.addColorStop(.5,'rgba(70,90,180,.05)');g.addColorStop(1,'rgba(0,0,0,0)');cx.fillStyle=g;cx.fillRect(0,0,W,H);
- var ox=W*.68,oy=H*.46;
- for(var i=0;i<stars.length;i++){var s=stars[i];
-  if(!reduce)s.z-=.0016+s.s*.0007;
-  if(s.z<=.02){stars[i]=s=mk(false)}
-  var k=1/s.z*.18,x=ox+s.x*W*k*.5,y=oy+s.y*H*k*.5;
-  if(x<-10||x>W+10||y<-10||y>H+10){if(!reduce){stars[i]=mk(false)}continue}
-  var a=Math.min(1,(1-s.z)*1.4+.15),r=s.s*(1.1-s.z)+.2;
-  cx.fillStyle='rgba(255,255,255,'+a.toFixed(2)+')';cx.beginPath();cx.arc(x,y,r,0,6.283);cx.fill();
-  if(!reduce&&s.z<.5){cx.strokeStyle='rgba(255,255,255,'+(a*.35).toFixed(2)+')';cx.lineWidth=r*.8;cx.beginPath();cx.moveTo(x,y);cx.lineTo(x-(x-ox)*.04,y-(y-oy)*.04);cx.stroke()}
- }
- if(!reduce){
-  if(!shoot&&Math.random()<.003)shoot={x:Math.random()*W*.8+W*.2,y:Math.random()*H*.4,l:0};
-  if(shoot){shoot.l+=.02;var p=shoot.l,sx=shoot.x-p*W*.35,sy=shoot.y+p*H*.22;
-   var lg=cx.createLinearGradient(sx,sy,sx+90,sy-56);lg.addColorStop(0,'rgba(255,255,255,.8)');lg.addColorStop(1,'rgba(255,255,255,0)');
-   cx.strokeStyle=lg;cx.lineWidth=1.2;cx.beginPath();cx.moveTo(sx,sy);cx.lineTo(sx+90,sy-56);cx.stroke();if(p>1)shoot=null}
- }
-}
-function loop(now){frame(now);if(run&&!reduce)raf=requestAnimationFrame(loop)}
-function start(){if(run)return;run=true;raf=requestAnimationFrame(loop)}
+var cx=cv.getContext('2d'),W,H,dpr,run=false,raf,t0=performance.now(),S={},reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function size(){dpr=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);init()}
+function init(){var n=W<700?60:120;S.p=[];for(var i=0;i<n;i++)S.p.push({x:Math.random()*W,y:Math.random()*H,v:4+Math.random()*10,ph:Math.random()*6.283,s:.5+Math.random()*1.4});}
+function draw(t){cx.clearRect(0,0,W,H);var m=W<700?.6:1;var sx=W*1.02,sy=-H*.08,ang=Math.atan2(H*.62-sy,W*.42-sx),half=.30,L=Math.max(W,H)*1.5,fl=(.93+.07*Math.sin(t*41)*Math.sin(t*13+1))*m,i;
+var ex=sx+Math.cos(ang)*L,ey=sy+Math.sin(ang)*L,g=cx.createLinearGradient(sx,sy,ex,ey);g.addColorStop(0,'rgba(255,255,255,'+.30*fl+')');g.addColorStop(.6,'rgba(255,255,255,'+.07*fl+')');g.addColorStop(1,'rgba(255,255,255,0)');
+cx.fillStyle=g;cx.beginPath();cx.moveTo(sx,sy);cx.lineTo(sx+Math.cos(ang-half)*L,sy+Math.sin(ang-half)*L);cx.lineTo(sx+Math.cos(ang+half)*L,sy+Math.sin(ang+half)*L);cx.closePath();cx.fill();
+for(i=0;i<S.p.length;i++){var p=S.p[i],x=(p.x-t*p.v*.5+W*4)%W,y=(p.y-t*p.v*.8+H*4)%H+Math.sin(t*.6+p.ph)*6,a=Math.atan2(y-sy,x-sx),d=Math.abs(Math.atan2(Math.sin(a-ang),Math.cos(a-ang)));
+ if(d<half){var k=(1-d/half)*(.5+.5*Math.sin(t*1.3+p.ph));cx.fillStyle='rgba(255,255,255,'+(.55*k*m)+')';cx.beginPath();cx.arc(x,y,p.s,0,7);cx.fill()}}
+var fy=H*.44,fx=W*.7,fw=W*.55,gl=cx.createLinearGradient(fx-fw/2,0,fx+fw/2,0);gl.addColorStop(0,'rgba(255,255,255,0)');gl.addColorStop(.5,'rgba(255,255,255,'+(.30+.12*Math.sin(t*.9))*m+')');gl.addColorStop(1,'rgba(255,255,255,0)');cx.fillStyle=gl;cx.fillRect(fx-fw/2,fy-1,fw,2);
+var gl2=cx.createRadialGradient(fx,fy,0,fx,fy,fw*.18);gl2.addColorStop(0,'rgba(255,255,255,'+.10*m+')');gl2.addColorStop(1,'rgba(0,0,0,0)');cx.fillStyle=gl2;cx.fillRect(fx-fw*.18,fy-fw*.18,fw*.36,fw*.36);
+var fw2=96,off=(t*26)%fw2,y0=H-84,x;cx.strokeStyle='rgba(255,255,255,'+.10*m+')';cx.lineWidth=1;
+for(x=W*.45-off;x<W+fw2;x+=fw2){if(x<W*.42)continue;cx.strokeRect(x,y0,fw2-12,52);cx.fillStyle='rgba(255,255,255,'+.12*m+')';cx.fillRect(x+10,y0-10,6,4);cx.fillRect(x+fw2-30,y0-10,6,4);cx.fillRect(x+10,y0+58,6,4);cx.fillRect(x+fw2-30,y0+58,6,4)}}
+function frame(n){draw((n-t0)/1000);if(run&&!reduce)raf=requestAnimationFrame(frame)}
+function start(){if(run)return;run=true;raf=requestAnimationFrame(frame)}
 function stop(){run=false;cancelAnimationFrame(raf)}
-size();frame(performance.now());
-if(!reduce){
- if('IntersectionObserver' in window)new IntersectionObserver(function(e){e[0].isIntersecting&&!document.hidden?start():stop()},{threshold:.02}).observe(cv);else start();
- document.addEventListener('visibilitychange',function(){document.hidden?stop():start()});
-}
-var rt;addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){size();frame(performance.now())},150)});
+addEventListener('resize',function(){size();draw(0)});
+if('IntersectionObserver' in window)new IntersectionObserver(function(e){e[0].isIntersecting&&!document.hidden?start():stop()}).observe(cv);else start();
+document.addEventListener('visibilitychange',function(){document.hidden?stop():start()});
+size();draw(0);if(!reduce)start();
 })();
-
+</script>
+<script>/* Hero background video: loads only if the MP4 exists; otherwise the canvas animation stays. */
+(function(){var v=document.querySelector('.hero-bg-video');if(!v)return;var hero=v.closest('.hero'),cv=hero&&hero.querySelector('.hero-canvas');
+if(matchMedia('(prefers-reduced-motion: reduce)').matches||(navigator.connection&&navigator.connection.saveData)){v.remove();return}
+v.muted=true;v.addEventListener('error',function(){v.remove()});
+v.addEventListener('canplay',function(){v.classList.add('is-live');hero.classList.add('vid-live');setTimeout(function(){if(cv)cv.style.display='none'},900);var p=v.play();if(p&&p.catch)p.catch(function(){})},{once:true});
+if('IntersectionObserver' in window)new IntersectionObserver(function(e){if(!v.isConnected||!v.classList.contains('is-live'))return;if(e[0].isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause()}).observe(hero);
+v.src=v.dataset.src;v.load()})();
 </script>
 </body>
 </html>

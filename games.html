@@ -44,7 +44,7 @@ button{color:inherit}
 .nav-util{gap:28px}
 .nav-util a{color:var(--white-65)}
 .nav-links a.nav-join{padding:0 17px;min-height:40px;display:inline-flex;align-items:center;border:1px solid var(--white-45);border-radius:2px;color:var(--white);transition:background .25s,color .25s}
-.nav-links a.nav-join::after{display:none}.nav-links a.nav-back{color:var(--white-65);padding-right:28px;margin-right:-8px;border-right:1px solid var(--white-22)}.nav-links a.nav-back::after{display:none}.nav-links a.nav-back:hover{color:var(--white)}@media (max-width:700px){.nav-links a.nav-back{padding:17px 0;margin-right:0;border-right:0;border-bottom:1px solid var(--white-12)}}
+.nav-links a.nav-join::after{display:none}
 .nav-links a.nav-join:hover{background:var(--white);color:var(--black)}
 .menu-button{display:none;padding:0;border:0;background:transparent;cursor:pointer;font-size:0;line-height:0}
 .menu-button span{display:block;width:22px;height:1px;background:var(--white-80);transition:transform .25s ease,opacity .2s ease}
@@ -56,18 +56,6 @@ button{color:inherit}
 .az-outline-button{border-color:rgba(255,255,255,.42);color:#fff;background:transparent}
 .az-outline-button:hover{border-color:#fff;background:var(--white-07)}
 .meta-label{color:rgba(255,255,255,.42);font-size:9px;letter-spacing:.16em;text-transform:uppercase}
-.azryon-footer{padding:46px 0 24px;border-top:1px solid var(--white-12);background:#000}
-.azryon-footer-inner{width:min(calc(100% - 64px),1240px);margin:0 auto;display:grid;grid-template-columns:minmax(225px,1.45fr) repeat(3,minmax(108px,.72fr));gap:clamp(26px,4.2vw,58px);align-items:start}
-.azryon-footer-brand img{width:152px;height:auto;display:block}
-.azryon-footer-description{margin:14px 0 0;color:var(--white-45);font-size:10px;letter-spacing:.11em}
-.azryon-footer-heading{margin:4px 0 17px;color:rgba(255,255,255,.72);font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
-.azryon-footer-group ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
-.azryon-footer-group a{display:inline-flex;gap:7px;color:rgba(255,255,255,.72);font-size:11px;line-height:1.6}
-.azryon-footer-group a:hover{color:#fff}
-.azryon-footer-bottom{width:min(calc(100% - 64px),1240px);margin:48px auto 0;padding-top:18px;border-top:1px solid rgba(255,255,255,.10);display:flex;justify-content:space-between;gap:16px 24px;color:rgba(255,255,255,.35);font-size:8px;letter-spacing:.13em;line-height:1.7;text-transform:uppercase}
-.az-legal-footer-links{width:min(calc(100% - 64px),1240px);margin:14px auto 0;display:flex;flex-wrap:wrap;gap:8px 22px}
-.az-legal-footer-links a,.az-legal-footer-links button{padding:0;border:0;background:none;cursor:pointer;color:rgba(255,255,255,.45);font-size:8px;letter-spacing:.13em;text-transform:uppercase}
-.az-legal-footer-links a:hover,.az-legal-footer-links button:hover{color:#fff}
 .az-cookie-banner{position:fixed;z-index:40;left:20px;right:20px;bottom:20px;max-width:440px;padding:22px;background:#000;border:1px solid var(--white-22)}
 .az-cookie-banner[hidden]{display:none}
 .az-cookie-banner__eyebrow{margin:0 0 8px;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--white-65)}
@@ -329,6 +317,20 @@ body.kids-mode [data-discord],body.kids-mode a[target="_blank"],body.kids-mode f
 @media (max-width: 900px){.ag-page .feature{grid-template-columns: 1fr; gap: 26px;}}
 @media (max-width: 720px){.ag-page .ticker{padding: 14px 0;}.ag-page .ticker span{font-size: 10px; letter-spacing: .2em;}.ag-page .ticker-track{gap: 24px; animation-duration: 36s;}.ag-page .feature-media{border-radius: 10px;}.ag-page .feature h2{font-size: clamp(28px, 8vw, 34px);}.ag-page .feature-text{font-size: 13px; margin-top: 14px;}.ag-page .feature-meta{margin-top: 16px;}.ag-page .feature .play-link{height: 36px; margin-top: 20px; font-size: 9px;}.ag-page .cta{flex-direction: column; align-items: flex-start; gap: 22px; padding: 64px 0;}.ag-page .cta h2{font-size: clamp(30px, 9vw, 38px);}}
 @media (prefers-reduced-motion: reduce){.ag-page .ticker-track{animation: none;}.ag-page .feature-media img{transition: none;}}
+.azf{padding:56px 0 28px;border-top:1px solid var(--white-12);background:#000}
+.azf-wrap{width:min(calc(100% - 64px),1240px);margin:0 auto}
+.azf-main{display:grid;grid-template-columns:minmax(225px,1.45fr) repeat(3,minmax(108px,.72fr));gap:clamp(26px,4.2vw,58px);padding-top:0;align-items:start}
+.azf-brand img{display:block;width:152px;height:auto}
+.azf-brand p{margin:14px 0 0;color:var(--white-45);font-size:10px;letter-spacing:.11em}
+.azf-col h2{margin:4px 0 17px;color:rgba(255,255,255,.72);font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.azf-col ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.azf-col a{display:inline-flex;gap:7px;color:rgba(255,255,255,.62);font-size:12px;line-height:1.6;transition:color .25s}
+.azf-col a:hover,.azf-col a[aria-current="page"]{color:#fff}
+.azf-bottom{margin-top:52px;padding-top:18px;border-top:1px solid rgba(255,255,255,.10);display:flex;justify-content:space-between;gap:16px 24px;color:rgba(255,255,255,.35);font-size:9px;letter-spacing:.13em;line-height:1.7;text-transform:uppercase}
+.azf-legal{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px 22px}
+.azf-legal a,.azf-legal button{padding:0;border:0;background:none;cursor:pointer;color:rgba(255,255,255,.45);font:inherit;font-size:9px;letter-spacing:.13em;text-transform:uppercase;transition:color .25s}
+.azf-legal a:hover,.azf-legal button:hover{color:#fff}
+@media (max-width:700px){.azf{padding:40px 0 24px}.azf-wrap{width:min(calc(100% - 40px),var(--content))}.azf-main{grid-template-columns:1fr 1fr;padding-top:0}.azf-brand{grid-column:1/-1}.azf-bottom{flex-direction:column;margin-top:40px}}
 </style>
 </head>
 <body>
@@ -336,8 +338,7 @@ body.kids-mode [data-discord],body.kids-mode a[target="_blank"],body.kids-mode f
 <a class="wordmark" href="./games.html" aria-label="AZRYON GAMES home"><img src="./assets/azryon-games/azryon-games-logo.png" alt="AZRYON GAMES" width="1400" height="275"/></a>
 <button class="menu-button" type="button" aria-controls="primary-navigation" aria-expanded="false" aria-label="Open navigation"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
 <nav class="nav-links" id="primary-navigation" aria-label="Main navigation">
-<div class="nav-main"><a class="nav-back" href="./index.html">← Azryon Play</a><a href="./games.html" aria-current="page">Games</a><a href="./simulators.html">Simulators</a><a href="./immersive.html">Immersive</a><a href="./watch.html">Watch</a></div>
-<div class="nav-util"><a class="nav-join" data-discord href="#">Join Community</a></div>
+<div class="nav-main"><a href="./index.html">Home</a><a href="./games.html" aria-current="page">Games</a><a href="./simulators.html">Simulators</a><a href="./immersive.html">Immersive</a><a href="./watch.html">Watch</a></div>
 </nav></div></header>
 <main id="top" class="ag-page" tabindex="-1">
     <section class="hero" aria-labelledby="hero-title">
@@ -611,15 +612,17 @@ body.kids-mode [data-discord],body.kids-mode a[target="_blank"],body.kids-mode f
     </section>
 
   </main>
-<footer class="azryon-footer" aria-label="AZRYON PLAY site footer">
-<div class="azryon-footer-inner">
-<div><a class="azryon-footer-brand" href="./games.html" aria-label="AZRYON GAMES home"><img src="./assets/azryon-games/azryon-games-logo.png" alt="AZRYON GAMES" loading="lazy" width="1400" height="275"/></a><p class="azryon-footer-description">PLAY · SPACE · SCIENCE · TECHNOLOGY</p></div>
-<nav class="azryon-footer-group" aria-label="Explore"><h2 class="azryon-footer-heading">Explore</h2><ul><li><a href="./index.html">← Azryon Play</a></li><li><a href="./games.html">Games</a></li><li><a href="./simulators.html">Simulators</a></li><li><a href="./immersive.html">Immersive</a></li><li><a href="./watch.html">Watch</a></li></ul></nav>
-<nav class="azryon-footer-group" aria-label="Azryon Play"><h2 class="azryon-footer-heading">Play</h2><ul><li><a href="./community.html">Community</a></li><li><a href="./about.html">About</a></li><li><a href="./faq.html">FAQ</a></li></ul></nav>
-<nav class="azryon-footer-group" aria-label="AZRYON"><h2 class="azryon-footer-heading">AZRYON</h2><ul><li><a href="https://azryon.com/" rel="noopener">azryon.com <span aria-hidden="true">↗</span></a></li><li><a href="mailto:contact@azryon.com">contact@azryon.com</a></li></ul></nav>
+<footer class="azf" aria-label="AZRYON PLAY site footer">
+<div class="azf-wrap">
+<div class="azf-main">
+<div class="azf-brand"><a href="./games.html" aria-label="AZRYON GAMES home"><img src="./assets/azryon-games/azryon-games-logo.png" alt="AZRYON GAMES" loading="lazy" width="1400" height="275"/></a><p>PART OF AZRYON PLAY</p></div>
+<nav class="azf-col" aria-label="Explore"><h2>Explore</h2><ul><li><a href="./index.html">Home</a></li><li><a href="./games.html" aria-current="page">Games</a></li><li><a href="./simulators.html">Simulators</a></li><li><a href="./immersive.html">Immersive</a></li><li><a href="./watch.html">Watch</a></li></ul></nav>
+<nav class="azf-col" aria-label="Azryon Play"><h2>Play</h2><ul><li><a href="./community.html">Community</a></li><li><a href="./about.html">About</a></li><li><a href="./faq.html">FAQ</a></li></ul></nav>
+<nav class="azf-col" aria-label="AZRYON"><h2>AZRYON</h2><ul><li><a href="https://azryon.com/" rel="noopener">azryon.com <span aria-hidden="true">↗</span></a></li><li><a href="mailto:contact@azryon.com">contact@azryon.com</a></li></ul></nav>
 </div>
-<div class="azryon-footer-bottom"><span>© <span id="year">2026</span> AZRYON LLC. ALL RIGHTS RESERVED.</span><span>THINK BEYOND. BUILD FORWARD.</span></div>
-<nav class="az-legal-footer-links" aria-label="Legal and privacy"><a href="./privacy-policy.html">Privacy Policy</a><a href="./terms.html">Terms of Use</a><a href="./cookie-policy.html">Cookie Policy</a><button type="button" data-az-cookie-settings>Cookie Settings</button></nav>
+<div class="azf-bottom"><span>© <span id="year">2026</span> AZRYON LLC. ALL RIGHTS RESERVED.</span><span>THINK BEYOND. BUILD FORWARD.</span></div>
+<nav class="azf-legal" aria-label="Legal and privacy"><a href="./privacy-policy.html">Privacy Policy</a><a href="./terms.html">Terms of Use</a><a href="./cookie-policy.html">Cookie Policy</a><button type="button" data-az-cookie-settings>Cookie Settings</button></nav>
+</div>
 </footer>
 <div class="ag-page" id="ag-modal-root">
 <div class="game-modal" id="game-modal" aria-hidden="true">

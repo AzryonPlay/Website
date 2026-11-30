@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <meta name="theme-color" content="#000000"/>
 <meta name="color-scheme" content="dark"/>
-<title>Simulators | Azryon Play</title>
+<title>Simulators - Azryon Play</title>
 <meta name="description" content="Azryon Play Simulators: real physics and real science. Fly rocket descents, explore the solar system and more, right in your browser."/>
 <link rel="canonical" href="https://play.azryon.com/simulators.html"/>
 <meta property="og:type" content="website"/><meta property="og:site_name" content="Azryon Play"/><meta property="og:title" content="Simulators | Azryon Play"/><meta property="og:description" content="Azryon Play Simulators: real physics and real science. Fly rocket descents, explore the solar system and more, right in your browser."/><meta property="og:image" content="https://play.azryon.com/og-image.png"/>
@@ -155,7 +155,7 @@ body.kids-mode [data-discord],body.kids-mode a[target="_blank"],body.kids-mode f
 @media (max-width: 430px){.ag-page .game-grid{grid-template-columns: 1fr; gap: 14px;}.ag-page .game-content p{min-height: 0;}.ag-page .game-tag{display: block;}}
 @media (prefers-reduced-motion: reduce){.ag-page .reveal{opacity: 1; transform: none;}.ag-page .hero-title, .ag-page .hero-subtitle, .ag-page .hero-bottom{opacity: 1; transform: none; animation: none !important;}}
 .ag-page .hero{background: #000;}
-.ag-page .hero-space-canvas{position: absolute; z-index: 0; inset: 0; display: block; width: 100%; height: 100%; pointer-events: none; opacity: .92;}
+
 .ag-page .hero::before{background: linear-gradient(90deg, #000 0%, rgba(0,0,0,.98) 22%, rgba(0,0,0,.84) 38%, rgba(0,0,0,.30) 62%, rgba(0,0,0,.04) 100%);}
 .ag-page .hero::after{background: linear-gradient(0deg, #000 0%, transparent 20%, transparent 82%, rgba(0,0,0,.18) 100%);}
 .ag-page .play-link{min-height: 30px; gap: 9px; padding: 0 11px; border: 1px solid rgba(255,255,255,.88); border-radius: 3px; background: #f2f2f0; color: #050505; font-size: 9px; font-weight: 700; letter-spacing: .085em; line-height: 1; box-shadow: 0 1px 0 rgba(255,255,255,.12) inset; transition: color .24s ease, background .24s ease, border-color .24s ease, transform .24s var(--ease), box-shadow .24s ease;}
@@ -164,66 +164,64 @@ body.kids-mode [data-discord],body.kids-mode a[target="_blank"],body.kids-mode f
 .ag-page .play-link:hover span{transform: translateX(2px);}
 .ag-page .play-link:active{transform: translateY(0) scale(.98);}
 .ag-page .play-link:focus-visible{outline: 2px solid #fff; outline-offset: 3px;}
-@media (max-width: 700px){.ag-page .hero-space-canvas{opacity: .72;}.ag-page .hero::before{background: linear-gradient(90deg, rgba(0,0,0,.92) 0%, rgba(0,0,0,.76) 34%, rgba(0,0,0,.28) 72%, rgba(0,0,0,.12) 100%);}.ag-page .play-link{min-height: 29px; padding: 0 9px; font-size: 8px;}}
+@media (max-width: 700px){.ag-page .hero::before{background: linear-gradient(90deg, rgba(0,0,0,.92) 0%, rgba(0,0,0,.76) 34%, rgba(0,0,0,.28) 72%, rgba(0,0,0,.12) 100%);}.ag-page .play-link{min-height: 29px; padding: 0 9px; font-size: 8px;}}
 @media (prefers-reduced-motion: reduce){.ag-page .play-link, .ag-page .play-link span{transition: none !important;}}
 .ag-page .hero{position: relative; isolation: isolate; background: #000 !important;}
-.ag-page .hero-video-shell{position: absolute; z-index: 0; inset: 0; overflow: hidden; pointer-events: none; background: #000;}
-.ag-page .hero-video{display: block; position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 66% center; background: #000; --loop-fade: 0; filter: saturate(.78) brightness(.76) contrast(1.10); transform: scale(1.015); transition: opacity .55s ease; opacity: calc(.96 * var(--loop-fade));}
-.ag-page .hero-video.is-loaded{opacity: calc(.96 * var(--loop-fade));}
+
 .ag-page .hero::before{z-index: 1; background: linear-gradient(90deg, #000 0%, #000 13%, rgba(0,0,0,.96) 27%, rgba(0,0,0,.78) 41%, rgba(0,0,0,.42) 57%, rgba(0,0,0,.10) 78%, rgba(0,0,0,.20) 100%), linear-gradient(0deg, #000 0%, transparent 18%, transparent 78%, rgba(0,0,0,.48) 100%);}
 .ag-page .hero::after{z-index: 1; background: radial-gradient(ellipse 82% 88% at 72% 48%, transparent 0%, rgba(0,0,0,.025) 60%, rgba(0,0,0,.22) 100%);}
 .ag-page .hero-inner{z-index: 2;}
 .ag-page .hero-caption{z-index: 2;}
-@media (max-width: 1100px){.ag-page .hero-video{object-position: 64% center; filter: saturate(.72) brightness(.70) contrast(1.10);}.ag-page .hero::before{background: linear-gradient(90deg, #000 0%, rgba(0,0,0,.97) 19%, rgba(0,0,0,.86) 37%, rgba(0,0,0,.52) 58%, rgba(0,0,0,.12) 100%), linear-gradient(0deg, #000 0%, transparent 22%, transparent 74%, rgba(0,0,0,.42) 100%);}}
-@media (max-width: 700px){.ag-page .hero-video{object-position: 62% center; filter: saturate(.68) brightness(.60) contrast(1.10); transform: scale(1.06);}.ag-page .hero::before{background: linear-gradient(90deg, rgba(0,0,0,.90) 0%, rgba(0,0,0,.78) 36%, rgba(0,0,0,.42) 70%, rgba(0,0,0,.18) 100%), linear-gradient(0deg, #000 0%, rgba(0,0,0,.08) 48%, rgba(0,0,0,.44) 100%);}.ag-page .hero::after{background: linear-gradient(0deg, #000 0%, transparent 42%, rgba(0,0,0,.28) 100%);}}
-@media (prefers-reduced-motion: reduce){.ag-page .hero-video{display: none;}}
+@media (max-width: 1100px){.ag-page .hero::before{background: linear-gradient(90deg, #000 0%, rgba(0,0,0,.97) 19%, rgba(0,0,0,.86) 37%, rgba(0,0,0,.52) 58%, rgba(0,0,0,.12) 100%), linear-gradient(0deg, #000 0%, transparent 22%, transparent 74%, rgba(0,0,0,.42) 100%);}}
+@media (max-width: 700px){.ag-page .hero::before{background: linear-gradient(90deg, rgba(0,0,0,.90) 0%, rgba(0,0,0,.78) 36%, rgba(0,0,0,.42) 70%, rgba(0,0,0,.18) 100%), linear-gradient(0deg, #000 0%, rgba(0,0,0,.08) 48%, rgba(0,0,0,.44) 100%);}.ag-page .hero::after{background: linear-gradient(0deg, #000 0%, transparent 42%, rgba(0,0,0,.28) 100%);}}
+
 .ag-page .hero-bottom .text-link{min-height: 35px; gap: 9px; padding: 7px 10px; font-size: 10px;}
 .ag-page .hero-bottom .text-link:hover{gap: 10px;}
 .ag-page .hero-bottom .text-link span{font-size: 14px;}
 @media (max-width: 700px){.ag-page .hero-bottom .text-link{min-height: 34px; gap: 8px; padding: 7px 9px; font-size: 9px;}.ag-page .hero-bottom .text-link span{font-size: 13px;}}
-.ag-page #games.section{position: relative; width: 100%; max-width: none; margin: 0; padding: clamp(80px, 9vw, 128px) max(20px, calc((100% - 1240px) / 2)) clamp(88px, 9vw, 136px); background: #000; border-top: 1px solid rgba(255,255,255,.08);}
-.ag-page #games .section-head, .ag-page #games .library-toolbar, .ag-page #games .game-grid, .ag-page #games .empty-state{width: 100%; max-width: 1240px; margin-left: auto; margin-right: auto;}
-.ag-page #games .section-head{display: grid; grid-template-columns: 1.1fr .7fr; align-items: end; gap: clamp(28px, 5vw, 72px); margin-bottom: clamp(40px, 5vw, 64px);}
-.ag-page #games .section-kicker{display: flex; align-items: center; gap: 12px; margin: 0 0 20px; color: rgba(255,255,255,.55);}
-.ag-page #games .section-kicker::before{content: ""; width: 28px; height: 1px; background: rgba(255,255,255,.6);}
-.ag-page #games .section-intro{max-width: 380px; margin: 0 0 6px auto; color: rgba(255,255,255,.58); font-size: 14px; line-height: 1.8;}
-.ag-page #games .library-toolbar{display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 0; margin-bottom: 28px; padding: 0 0 16px; border-bottom: 1px solid rgba(255,255,255,.1);}
-.ag-page #games .collection-count{color: rgba(255,255,255,.42); font-size: 10px; letter-spacing: .18em;}
-.ag-page #games .search{width: min(230px, 46vw); color: rgba(255,255,255,.45);}
-.ag-page #games .search input{font-size: 12px; border-bottom-color: rgba(255,255,255,.18);}
-.ag-page #games .game-grid{display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px;}
-.ag-page #games .game-card{position: relative; display: block; min-width: 0; padding: 0; overflow: visible; border: 0; border-radius: 0; background: transparent; box-shadow: none; transform: none;}
-.ag-page #games .game-card:hover{transform: none; background: transparent; border: 0;}
-.ag-page #games .game-art{position: relative; aspect-ratio: 4 / 3; overflow: hidden; border: 1px solid rgba(255,255,255,.1); border-radius: 8px; background: #0a0a0a; transition: border-color .4s ease, box-shadow .5s ease;}
-.ag-page #games .game-art::after{content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, rgba(0,0,0,0) 55%, rgba(0,0,0,.55) 100%); opacity: .8; transition: opacity .4s ease;}
-.ag-page #games .game-art img{width: 100%; height: 100%; object-fit: cover; filter: saturate(.95) brightness(.92); transition: transform 1s var(--ease), filter .5s ease;}
-.ag-page #games .game-card:hover .game-art{border-color: rgba(255,255,255,.34); box-shadow: 0 24px 60px rgba(255,255,255,.04);}
-.ag-page #games .game-card:hover .game-art img{transform: scale(1.04); filter: saturate(1.05) brightness(1);}
-.ag-page #games .game-art-label{display: none;}
-.ag-page #games .game-number{position: absolute; z-index: 2; top: 12px; left: 14px; right: auto; padding: 0; border: 0; background: none; backdrop-filter: none; color: #fff; font-size: 11px; letter-spacing: .16em; text-shadow: 0 1px 10px rgba(0,0,0,.7);}
-.ag-page #games .game-art .play-cue{position: absolute; z-index: 2; right: 12px; bottom: 12px; display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid rgba(255,255,255,.45); border-radius: 50%; background: rgba(0,0,0,.35); backdrop-filter: blur(8px); opacity: 0; transform: translateY(6px) scale(.92); transition: opacity .35s ease, transform .35s var(--ease), background .3s ease;}
-.ag-page #games .play-cue svg{width: 14px; height: 14px; margin-left: 2px; fill: #fff;}
-.ag-page #games .game-card:hover .play-cue, .ag-page #games .game-card:focus-within .play-cue{opacity: 1; transform: none;}
-.ag-page #games .game-content{position: static; display: block; padding: 16px 2px 0; background: none;}
-.ag-page #games .game-card-topline{display: flex; align-items: center; gap: 8px; margin: 0 0 9px; flex-wrap: wrap; color: rgba(255,255,255,.45); font-size: 9px; letter-spacing: .15em;}
-.ag-page #games .game-type{color: rgba(255,255,255,.7);}
-.ag-page #games .game-type::before{display: none;}
-.ag-page #games .game-platform::before{content: "/"; margin-right: 10px; color: rgba(255,255,255,.25);}
-.ag-page #games .game-content h3{margin: 0; color: #fff; font-size: clamp(21px, 1.9vw, 25px); font-weight: 700; letter-spacing: -.035em; line-height: 1.08; text-shadow: none;}
-.ag-page #games .game-content p{max-width: 460px; min-height: 0; margin: 8px 0 0; color: rgba(255,255,255,.55); font-size: 12.5px; line-height: 1.65; text-shadow: none;}
-.ag-page #games .game-tag{display: none;}
-.ag-page #games .game-card-bottom{display: block; margin: 0; padding: 0; border: 0;}
-.ag-page #games .play-link{display: inline-flex; align-items: center; gap: 10px; min-height: 0; margin-top: 14px; padding: 0 0 3px; border: 0; border-bottom: 1px solid rgba(255,255,255,.35); border-radius: 0; background: none; box-shadow: none; color: #fff; font-size: 10px; font-weight: 700; letter-spacing: .16em; transition: gap .3s var(--ease), border-color .3s ease;}
-.ag-page #games .play-link::after{content: ""; position: absolute; inset: 0; z-index: 3;}
-.ag-page #games .play-link span{font-size: 14px; transition: transform .3s var(--ease);}
-.ag-page #games .game-card:hover .play-link{gap: 16px; border-color: #fff; background: none; transform: none;}
-.ag-page #games .game-card:hover .play-link span{transform: translate(2px, -2px);}
-.ag-page #games .play-link:focus-visible{outline: 0;}
-.ag-page #games .game-card:focus-within .game-art{border-color: #fff;}
-@media (max-width: 1100px){.ag-page #games .game-grid{grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 34px 20px;}.ag-page #games .game-art{aspect-ratio: 16 / 10;}}
-@media (max-width: 900px){.ag-page #games .section-head{grid-template-columns: 1fr; gap: 18px;}.ag-page #games .section-intro{margin: 0; max-width: 520px;}}
-@media (max-width: 720px){.ag-page #games.section{padding: 72px 20px 80px;}.ag-page #games .game-grid{grid-template-columns: minmax(0, 1fr); gap: 34px;}.ag-page #games .game-art{aspect-ratio: 16 / 9; border-radius: 8px;}.ag-page #games .game-art .play-cue{opacity: 1; transform: none; width: 36px; height: 36px; right: 12px; bottom: 12px;}.ag-page #games .game-content h3{font-size: 24px;}.ag-page #games .game-content p{font-size: 13px;}.ag-page #games .collection-count{white-space: normal; line-height: 1.5; font-size: 9px;}.ag-page #games .search{width: min(160px, 44vw);}}
-@media (prefers-reduced-motion: reduce){.ag-page #games *, .ag-page #games *::before, .ag-page #games *::after{transition: none !important;}.ag-page #games .game-card:hover .game-art img{transform: none;}}
+.ag-page #simulators.section{position: relative; width: 100%; max-width: none; margin: 0; padding: clamp(80px, 9vw, 128px) max(20px, calc((100% - 1240px) / 2)) clamp(88px, 9vw, 136px); background: #000; border-top: 1px solid rgba(255,255,255,.08);}
+.ag-page #simulators .section-head, .ag-page #simulators .library-toolbar, .ag-page #simulators .game-grid, .ag-page #simulators .empty-state{width: 100%; max-width: 1240px; margin-left: auto; margin-right: auto;}
+.ag-page #simulators .section-head{display: grid; grid-template-columns: 1.1fr .7fr; align-items: end; gap: clamp(28px, 5vw, 72px); margin-bottom: clamp(40px, 5vw, 64px);}
+.ag-page #simulators .section-kicker{display: flex; align-items: center; gap: 12px; margin: 0 0 20px; color: rgba(255,255,255,.55);}
+.ag-page #simulators .section-kicker::before{content: ""; width: 28px; height: 1px; background: rgba(255,255,255,.6);}
+.ag-page #simulators .section-intro{max-width: 380px; margin: 0 0 6px auto; color: rgba(255,255,255,.58); font-size: 14px; line-height: 1.8;}
+.ag-page #simulators .library-toolbar{display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 0; margin-bottom: 28px; padding: 0 0 16px; border-bottom: 1px solid rgba(255,255,255,.1);}
+.ag-page #simulators .collection-count{color: rgba(255,255,255,.42); font-size: 10px; letter-spacing: .18em;}
+.ag-page #simulators .search{width: min(230px, 46vw); color: rgba(255,255,255,.45);}
+.ag-page #simulators .search input{font-size: 12px; border-bottom-color: rgba(255,255,255,.18);}
+.ag-page #simulators .game-grid{display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px;}
+.ag-page #simulators .game-card{position: relative; display: block; min-width: 0; padding: 0; overflow: visible; border: 0; border-radius: 0; background: transparent; box-shadow: none; transform: none;}
+.ag-page #simulators .game-card:hover{transform: none; background: transparent; border: 0;}
+.ag-page #simulators .game-art{position: relative; aspect-ratio: 4 / 3; overflow: hidden; border: 1px solid rgba(255,255,255,.1); border-radius: 8px; background: #0a0a0a; transition: border-color .4s ease, box-shadow .5s ease;}
+.ag-page #simulators .game-art::after{content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, rgba(0,0,0,0) 55%, rgba(0,0,0,.55) 100%); opacity: .8; transition: opacity .4s ease;}
+.ag-page #simulators .game-art img{width: 100%; height: 100%; object-fit: cover; filter: saturate(.95) brightness(.92); transition: transform 1s var(--ease), filter .5s ease;}
+.ag-page #simulators .game-card:hover .game-art{border-color: rgba(255,255,255,.34); box-shadow: 0 24px 60px rgba(255,255,255,.04);}
+.ag-page #simulators .game-card:hover .game-art img{transform: scale(1.04); filter: saturate(1.05) brightness(1);}
+.ag-page #simulators .game-art-label{display: none;}
+.ag-page #simulators .game-number{position: absolute; z-index: 2; top: 12px; left: 14px; right: auto; padding: 0; border: 0; background: none; backdrop-filter: none; color: #fff; font-size: 11px; letter-spacing: .16em; text-shadow: 0 1px 10px rgba(0,0,0,.7);}
+.ag-page #simulators .game-art .play-cue{position: absolute; z-index: 2; right: 12px; bottom: 12px; display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid rgba(255,255,255,.45); border-radius: 50%; background: rgba(0,0,0,.35); backdrop-filter: blur(8px); opacity: 0; transform: translateY(6px) scale(.92); transition: opacity .35s ease, transform .35s var(--ease), background .3s ease;}
+.ag-page #simulators .play-cue svg{width: 14px; height: 14px; margin-left: 2px; fill: #fff;}
+.ag-page #simulators .game-card:hover .play-cue, .ag-page #simulators .game-card:focus-within .play-cue{opacity: 1; transform: none;}
+.ag-page #simulators .game-content{position: static; display: block; padding: 16px 2px 0; background: none;}
+.ag-page #simulators .game-card-topline{display: flex; align-items: center; gap: 8px; margin: 0 0 9px; flex-wrap: wrap; color: rgba(255,255,255,.45); font-size: 9px; letter-spacing: .15em;}
+.ag-page #simulators .game-type{color: rgba(255,255,255,.7);}
+.ag-page #simulators .game-type::before{display: none;}
+.ag-page #simulators .game-platform::before{content: "/"; margin-right: 10px; color: rgba(255,255,255,.25);}
+.ag-page #simulators .game-content h3{margin: 0; color: #fff; font-size: clamp(21px, 1.9vw, 25px); font-weight: 700; letter-spacing: -.035em; line-height: 1.08; text-shadow: none;}
+.ag-page #simulators .game-content p{max-width: 460px; min-height: 0; margin: 8px 0 0; color: rgba(255,255,255,.55); font-size: 12.5px; line-height: 1.65; text-shadow: none;}
+.ag-page #simulators .game-tag{display: none;}
+.ag-page #simulators .game-card-bottom{display: block; margin: 0; padding: 0; border: 0;}
+.ag-page #simulators .play-link{display: inline-flex; align-items: center; gap: 10px; min-height: 0; margin-top: 14px; padding: 0 0 3px; border: 0; border-bottom: 1px solid rgba(255,255,255,.35); border-radius: 0; background: none; box-shadow: none; color: #fff; font-size: 10px; font-weight: 700; letter-spacing: .16em; transition: gap .3s var(--ease), border-color .3s ease;}
+.ag-page #simulators .play-link::after{content: ""; position: absolute; inset: 0; z-index: 3;}
+.ag-page #simulators .play-link span{font-size: 14px; transition: transform .3s var(--ease);}
+.ag-page #simulators .game-card:hover .play-link{gap: 16px; border-color: #fff; background: none; transform: none;}
+.ag-page #simulators .game-card:hover .play-link span{transform: translate(2px, -2px);}
+.ag-page #simulators .play-link:focus-visible{outline: 0;}
+.ag-page #simulators .game-card:focus-within .game-art{border-color: #fff;}
+@media (max-width: 1100px){.ag-page #simulators .game-grid{grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 34px 20px;}.ag-page #simulators .game-art{aspect-ratio: 16 / 10;}}
+@media (max-width: 900px){.ag-page #simulators .section-head{grid-template-columns: 1fr; gap: 18px;}.ag-page #simulators .section-intro{margin: 0; max-width: 520px;}}
+@media (max-width: 720px){.ag-page #simulators.section{padding: 72px 20px 80px;}.ag-page #simulators .game-grid{grid-template-columns: minmax(0, 1fr); gap: 34px;}.ag-page #simulators .game-art{aspect-ratio: 16 / 9; border-radius: 8px;}.ag-page #simulators .game-art .play-cue{opacity: 1; transform: none; width: 36px; height: 36px; right: 12px; bottom: 12px;}.ag-page #simulators .game-content h3{font-size: 24px;}.ag-page #simulators .game-content p{font-size: 13px;}.ag-page #simulators .collection-count{white-space: normal; line-height: 1.5; font-size: 9px;}.ag-page #simulators .search{width: min(160px, 44vw);}}
+@media (prefers-reduced-motion: reduce){.ag-page #simulators *, .ag-page #simulators *::before, .ag-page #simulators *::after{transition: none !important;}.ag-page #simulators .game-card:hover .game-art img{transform: none;}}
 .ag-page .world{position: relative; overflow: hidden; isolation: isolate; background: #000; border-top: 1px solid rgba(255,255,255,.08); border-bottom: 1px solid rgba(255,255,255,.08);}
 .ag-page .world::before{content: ""; position: absolute; z-index: -1; top: -30%; left: 50%; width: min(1100px, 120vw); height: 720px; transform: translateX(-50%); background: radial-gradient(closest-side, rgba(255,255,255,.075), rgba(255,255,255,0) 72%); pointer-events: none;}
 .ag-page .world::after{content: ""; position: absolute; z-index: -1; inset: 0; pointer-events: none; opacity: .5; background-image: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px); background-size: 72px 72px; -webkit-mask-image: radial-gradient(ellipse at 50% 0%, #000 0%, transparent 62%); mask-image: radial-gradient(ellipse at 50% 0%, #000 0%, transparent 62%);}
@@ -252,8 +250,7 @@ body.kids-mode [data-discord],body.kids-mode a[target="_blank"],body.kids-mode f
 @media (max-width: 960px){.ag-page .world-top{grid-template-columns: 1fr; gap: 28px;}.ag-page .world-copy{margin-left: 0;}.ag-page .world-pillars{grid-template-columns: repeat(2, minmax(0, 1fr));}}
 @media (max-width: 560px){.ag-page .world-inner{width: calc(100% - 40px);}.ag-page .world h2{font-size: clamp(38px, 11vw, 48px);}.ag-page .world-pillars{grid-template-columns: 1fr;}.ag-page .pillar{padding: 24px 22px 26px;}.ag-page .pillar-num{margin-bottom: 26px;}.ag-page .world-stats{gap: 16px 36px;}}
 @media (prefers-reduced-motion: reduce){.ag-page .world *, .ag-page .world::before{transition: none !important;}}
-.ag-page .hero .hero-video{opacity: 0; transition: opacity 1.4s linear; transform: scale(1.015);}
-.ag-page .hero .hero-video.is-active{opacity: .96;}
+
 .ag-page .block{width: min(calc(100% - 64px), 1240px); margin: 0 auto; padding: clamp(80px, 9vw, 124px) 0;}
 .ag-page .block-head{display: grid; grid-template-columns: 1.1fr .7fr; align-items: end; gap: clamp(28px, 5vw, 72px); margin-bottom: clamp(40px, 5vw, 60px);}
 .ag-page .block-head .section-intro{max-width: 380px; margin: 0 0 6px auto; color: rgba(255,255,255,.58); font-size: 14px; line-height: 1.8;}
@@ -280,16 +277,15 @@ body.kids-mode [data-discord],body.kids-mode a[target="_blank"],body.kids-mode f
 .ag-page .faq-item p{max-width: 560px; margin: 0; padding: 0 0 26px; color: rgba(255,255,255,.58); font-size: 14px; line-height: 1.8;}
 @media (max-width: 960px){.ag-page .block-head, .ag-page .faq{grid-template-columns: 1fr; gap: 20px;}.ag-page .block-head .section-intro{margin: 0; max-width: 520px;}.ag-page .faq{gap: 8px;}}
 @media (max-width: 720px){.ag-page .block{width: calc(100% - 40px); padding: 68px 0;}.ag-page .steps{grid-template-columns: 1fr; border-top: 0;}.ag-page .step, .ag-page .step + .step{padding: 26px 0 28px; border-left: 0; border-top: 1px solid rgba(255,255,255,.12);}.ag-page .step-num{margin-bottom: 22px;}.ag-page .faq-item summary{font-size: 16px; padding: 20px 0;}}
-@media (prefers-reduced-motion: reduce){.ag-page .faq-item summary::after, .ag-page .hero .hero-video{transition: none !important;}}
+@media (prefers-reduced-motion: reduce){.ag-page .faq-item summary::after{transition: none !important;}}
 .ag-page .hero{border-bottom: 1px solid rgba(255,255,255,.12);}
-.ag-page .hero .hero-video-shell{position: absolute; inset: 0; overflow: hidden;}
-.ag-page .hero .hero-video{object-position: 66% center; transform: scale(1.015); filter: saturate(.78) brightness(.76) contrast(1.10);}
-@media (max-width: 720px){.ag-page .hero{min-height: 100svh;}.ag-page .hero .hero-video{object-position: 68% 50%; transform: none; filter: saturate(.85) brightness(.9) contrast(1.08);}.ag-page .hero::before{background: linear-gradient(0deg, #000 0%, rgba(0,0,0,.82) 22%, rgba(0,0,0,.4) 42%, rgba(0,0,0,0) 66%), linear-gradient(90deg, rgba(0,0,0,.45) 0%, rgba(0,0,0,0) 62%);}.ag-page .hero::after{background: none;}.ag-page .hero-inner{padding: 0 0 12svh; align-self: flex-end; width: calc(100% - 40px);}.ag-page .hero{align-items: flex-end;}.ag-page .eyebrow{margin-bottom: 16px; font-size: 9px; letter-spacing: .16em;}.ag-page .eyebrow::before{width: 22px;}.ag-page .hero-title{font-size: clamp(30px, 8.6vw, 36px); line-height: 1.06;}.ag-page .hero-subtitle{max-width: 320px; margin-top: 14px; font-size: 13px; line-height: 1.6;}.ag-page .hero-caption{display: none;}.ag-page h2{font-size: clamp(28px, 8vw, 34px); line-height: 1.05;}.ag-page #games h2, .ag-page .world h2, .ag-page .block h2{font-size: clamp(28px, 8vw, 34px);}.ag-page #games.section{padding: 60px 20px 64px;}.ag-page #games .section-head, .ag-page .block-head{gap: 12px; margin-bottom: 26px;}.ag-page .section-kicker, .ag-page .world-label{font-size: 9px; letter-spacing: .18em; margin-bottom: 14px;}.ag-page #games .section-intro, .ag-page .block-head .section-intro{font-size: 13px; line-height: 1.7;}.ag-page #games .library-toolbar{margin-bottom: 22px; padding-bottom: 12px;}.ag-page #games .game-grid{gap: 0;}.ag-page #games .game-card{display: grid; grid-template-columns: 124px minmax(0, 1fr); gap: 16px; align-items: center; padding: 16px 0; border-top: 1px solid rgba(255,255,255,.1);}.ag-page #games .game-card:last-child{border-bottom: 1px solid rgba(255,255,255,.1);}.ag-page #games .game-art{aspect-ratio: 1 / 1; border-radius: 8px;}.ag-page #games .game-number, .ag-page #games .game-art .play-cue{display: none;}.ag-page #games .game-content{padding: 0;}.ag-page #games .game-card-topline{margin-bottom: 6px; font-size: 8px; letter-spacing: .14em;}.ag-page #games .game-platform{display: none;}.ag-page #games .game-content h3{font-size: 19px;}.ag-page #games .game-content p{margin-top: 5px; font-size: 12px; line-height: 1.55; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;}.ag-page #games .play-link{margin-top: 10px; font-size: 9px;}.ag-page .block{padding: 56px 0;}.ag-page .steps{border-top: 1px solid rgba(255,255,255,.12);}.ag-page .step, .ag-page .step + .step{display: grid; grid-template-columns: 28px minmax(0, 1fr); column-gap: 16px; align-items: start; padding: 18px 0; border-top: 0; border-bottom: 1px solid rgba(255,255,255,.1);}.ag-page .step-num{display: none;}.ag-page .step svg{grid-row: 1 / span 2; width: 24px; height: 24px; margin: 2px 0 0;}.ag-page .step h3{margin: 0 0 4px; font-size: 16px;}.ag-page .step p{font-size: 12.5px; line-height: 1.6;}.ag-page .world-inner{padding: 60px 0 56px;}.ag-page .world-top{gap: 18px;}.ag-page .world-copy p{font-size: 13px; line-height: 1.75;}.ag-page .world-cta{margin-top: 20px; padding: 11px 18px; font-size: 10px;}.ag-page .world-pillars{grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 34px; border-radius: 12px;}.ag-page .pillar{padding: 18px 16px 20px;}.ag-page .pillar-num{display: none;}.ag-page .pillar svg{width: 22px; height: 22px; margin-bottom: 12px;}.ag-page .pillar h3{font-size: 13px; letter-spacing: .06em; margin-bottom: 6px;}.ag-page .pillar p{font-size: 11.5px; line-height: 1.55;}.ag-page .world-stats{display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 28px; padding-top: 20px;}.ag-page .world-stats div{flex-direction: column; align-items: flex-start; gap: 4px;}.ag-page .world-stats b{font-size: 20px;}.ag-page .world-stats span{font-size: 8px; letter-spacing: .14em;}.ag-page .faq{gap: 0;}.ag-page .faq-item summary{font-size: 14.5px; padding: 17px 0; gap: 16px;}.ag-page .faq-item p{font-size: 13px; line-height: 1.7; padding-bottom: 18px;}}
-.ag-page #games .play-link{display: inline-flex; align-items: center; gap: 10px; height: 38px; margin-top: 18px; padding: 0 18px 0 15px; border: 1px solid rgba(255,255,255,.3); border-radius: 999px; background: #000; color: #fff; box-shadow: none; font-size: 10px; font-weight: 700; letter-spacing: .16em; line-height: 1; transition: background .3s ease, color .3s ease, border-color .3s ease, gap .3s var(--ease);}
-.ag-page #games .play-link::before{content: ""; width: 8px; height: 10px; background: currentColor; clip-path: polygon(0 0, 100% 50%, 0 100%);}
-.ag-page #games .play-link span{display: none;}
-.ag-page #games .game-card:hover .play-link, .ag-page #games .game-card:focus-within .play-link{gap: 13px; background: #fff; border-color: #fff; color: #000;}
-@media (max-width: 720px){.ag-page #games .play-link{height: 32px; margin-top: 10px; padding: 0 14px 0 12px; font-size: 9px; gap: 8px;}}
+
+@media (max-width: 720px){.ag-page .hero{min-height: 100svh;}.ag-page .hero::before{background: linear-gradient(0deg, #000 0%, rgba(0,0,0,.82) 22%, rgba(0,0,0,.4) 42%, rgba(0,0,0,0) 66%), linear-gradient(90deg, rgba(0,0,0,.45) 0%, rgba(0,0,0,0) 62%);}.ag-page .hero::after{background: none;}.ag-page .hero-inner{padding: 0 0 12svh; align-self: flex-end; width: calc(100% - 40px);}.ag-page .hero{align-items: flex-end;}.ag-page .eyebrow{margin-bottom: 16px; font-size: 9px; letter-spacing: .16em;}.ag-page .eyebrow::before{width: 22px;}.ag-page .hero-title{font-size: clamp(30px, 8.6vw, 36px); line-height: 1.06;}.ag-page .hero-subtitle{max-width: 320px; margin-top: 14px; font-size: 13px; line-height: 1.6;}.ag-page .hero-caption{display: none;}.ag-page h2{font-size: clamp(28px, 8vw, 34px); line-height: 1.05;}.ag-page #simulators h2, .ag-page .world h2, .ag-page .block h2{font-size: clamp(28px, 8vw, 34px);}.ag-page #simulators.section{padding: 60px 20px 64px;}.ag-page #simulators .section-head, .ag-page .block-head{gap: 12px; margin-bottom: 26px;}.ag-page .section-kicker, .ag-page .world-label{font-size: 9px; letter-spacing: .18em; margin-bottom: 14px;}.ag-page #simulators .section-intro, .ag-page .block-head .section-intro{font-size: 13px; line-height: 1.7;}.ag-page #simulators .library-toolbar{margin-bottom: 22px; padding-bottom: 12px;}.ag-page #simulators .game-grid{gap: 0;}.ag-page #simulators .game-card{display: grid; grid-template-columns: 124px minmax(0, 1fr); gap: 16px; align-items: center; padding: 16px 0; border-top: 1px solid rgba(255,255,255,.1);}.ag-page #simulators .game-card:last-child{border-bottom: 1px solid rgba(255,255,255,.1);}.ag-page #simulators .game-art{aspect-ratio: 1 / 1; border-radius: 8px;}.ag-page #simulators .game-number, .ag-page #simulators .game-art .play-cue{display: none;}.ag-page #simulators .game-content{padding: 0;}.ag-page #simulators .game-card-topline{margin-bottom: 6px; font-size: 8px; letter-spacing: .14em;}.ag-page #simulators .game-platform{display: none;}.ag-page #simulators .game-content h3{font-size: 19px;}.ag-page #simulators .game-content p{margin-top: 5px; font-size: 12px; line-height: 1.55; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;}.ag-page #simulators .play-link{margin-top: 10px; font-size: 9px;}.ag-page .block{padding: 56px 0;}.ag-page .steps{border-top: 1px solid rgba(255,255,255,.12);}.ag-page .step, .ag-page .step + .step{display: grid; grid-template-columns: 28px minmax(0, 1fr); column-gap: 16px; align-items: start; padding: 18px 0; border-top: 0; border-bottom: 1px solid rgba(255,255,255,.1);}.ag-page .step-num{display: none;}.ag-page .step svg{grid-row: 1 / span 2; width: 24px; height: 24px; margin: 2px 0 0;}.ag-page .step h3{margin: 0 0 4px; font-size: 16px;}.ag-page .step p{font-size: 12.5px; line-height: 1.6;}.ag-page .world-inner{padding: 60px 0 56px;}.ag-page .world-top{gap: 18px;}.ag-page .world-copy p{font-size: 13px; line-height: 1.75;}.ag-page .world-cta{margin-top: 20px; padding: 11px 18px; font-size: 10px;}.ag-page .world-pillars{grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 34px; border-radius: 12px;}.ag-page .pillar{padding: 18px 16px 20px;}.ag-page .pillar-num{display: none;}.ag-page .pillar svg{width: 22px; height: 22px; margin-bottom: 12px;}.ag-page .pillar h3{font-size: 13px; letter-spacing: .06em; margin-bottom: 6px;}.ag-page .pillar p{font-size: 11.5px; line-height: 1.55;}.ag-page .world-stats{display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 28px; padding-top: 20px;}.ag-page .world-stats div{flex-direction: column; align-items: flex-start; gap: 4px;}.ag-page .world-stats b{font-size: 20px;}.ag-page .world-stats span{font-size: 8px; letter-spacing: .14em;}.ag-page .faq{gap: 0;}.ag-page .faq-item summary{font-size: 14.5px; padding: 17px 0; gap: 16px;}.ag-page .faq-item p{font-size: 13px; line-height: 1.7; padding-bottom: 18px;}}
+.ag-page #simulators .play-link{display: inline-flex; align-items: center; gap: 10px; height: 38px; margin-top: 18px; padding: 0 18px 0 15px; border: 1px solid rgba(255,255,255,.3); border-radius: 999px; background: #000; color: #fff; box-shadow: none; font-size: 10px; font-weight: 700; letter-spacing: .16em; line-height: 1; transition: background .3s ease, color .3s ease, border-color .3s ease, gap .3s var(--ease);}
+.ag-page #simulators .play-link::before{content: ""; width: 8px; height: 10px; background: currentColor; clip-path: polygon(0 0, 100% 50%, 0 100%);}
+.ag-page #simulators .play-link span{display: none;}
+.ag-page #simulators .game-card:hover .play-link, .ag-page #simulators .game-card:focus-within .play-link{gap: 13px; background: #fff; border-color: #fff; color: #000;}
+@media (max-width: 720px){.ag-page #simulators .play-link{height: 32px; margin-top: 10px; padding: 0 14px 0 12px; font-size: 9px; gap: 8px;}}
 .ag-page .world{background: #000;}
 .ag-page .world::before{display: none;}
 .ag-page .world::after{opacity: 1; background-image: linear-gradient(rgba(255,255,255,.06) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.06) 1px, transparent 1px); background-size: 64px 64px; -webkit-mask-image: linear-gradient(180deg, #000 0%, rgba(0,0,0,.55) 35%, transparent 70%); mask-image: linear-gradient(180deg, #000 0%, rgba(0,0,0,.55) 35%, transparent 70%);}
@@ -320,17 +316,16 @@ body.kids-mode [data-discord],body.kids-mode a[target="_blank"],body.kids-mode f
 @media (prefers-reduced-motion: reduce){.ag-page .ticker-track{animation: none;}.ag-page .feature-media img{transition: none;}}
 
 /* ---- section pages (Simulators / Immersive / Watch) ---- */
-.ag-page .hero-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
-.ag-page #games .game-grid.cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}
-.ag-page #games .game-grid.cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}
-.ag-page #games .game-art.soon-art{background:radial-gradient(circle at 72% 28%,rgba(120,150,255,.20),transparent 52%),radial-gradient(circle at 20% 90%,rgba(255,255,255,.06),transparent 45%),#0a0a0a}
-.ag-page #games .game-grid.cols-2 .game-art{aspect-ratio:16/7}
+.ag-page #simulators .game-grid.cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ag-page #simulators .game-grid.cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ag-page #simulators .game-art.soon-art{background:radial-gradient(circle at 72% 28%,rgba(120,150,255,.20),transparent 52%),radial-gradient(circle at 20% 90%,rgba(255,255,255,.06),transparent 45%),#0a0a0a}
+.ag-page #simulators .game-grid.cols-2 .game-art{aspect-ratio:16/7}
 .ag-page .soon-art::before{content:"";position:absolute;left:50%;top:50%;width:46%;aspect-ratio:1;border:1px solid rgba(255,255,255,.18);border-radius:50%;transform:translate(-50%,-50%)}
 .ag-page .soon-art::after{border:0}
 .ag-page .soon-pill{display:inline-flex;align-items:center;min-height:34px;padding:0 14px;border:1px solid rgba(255,255,255,.22);border-radius:999px;color:rgba(255,255,255,.65);font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
 .ag-page .note-line{margin:0;color:rgba(255,255,255,.45);font-size:12px;letter-spacing:.06em}
-@media (max-width:900px){.ag-page #games .game-grid.cols-3{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:720px){.ag-page #games .game-grid.cols-2,.ag-page #games .game-grid.cols-3{grid-template-columns:1fr}}
+@media (max-width:900px){.ag-page #simulators .game-grid.cols-3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:720px){.ag-page #simulators .game-grid.cols-2,.ag-page #simulators .game-grid.cols-3{grid-template-columns:1fr}}
 
 .azf{padding:56px 0 28px;border-top:1px solid var(--white-12);background:#000}
 .azf-wrap{width:min(calc(100% - 64px),1240px);margin:0 auto}
@@ -346,10 +341,26 @@ body.kids-mode [data-discord],body.kids-mode a[target="_blank"],body.kids-mode f
 .azf-legal a,.azf-legal button{padding:0;border:0;background:none;cursor:pointer;color:rgba(255,255,255,.45);font:inherit;font-size:9px;letter-spacing:.13em;text-transform:uppercase;transition:color .25s}
 .azf-legal a:hover,.azf-legal button:hover{color:#fff}
 @media (max-width:700px){.azf{padding:40px 0 24px}.azf-wrap{width:min(calc(100% - 40px),var(--content))}.azf-main{grid-template-columns:1fr 1fr;padding-top:0}.azf-brand{grid-column:1/-1}.azf-bottom{flex-direction:column;margin-top:40px}}
-.hero-bg-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:66% center;z-index:0;opacity:0;transition:opacity 1.2s ease;pointer-events:none;background:#000;filter:saturate(.8) brightness(.72) contrast(1.08)}
-.hero-bg-video.is-live{opacity:.95}.hero-canvas{transition:opacity .8s ease}
+.hero-bg-video{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:66% center;z-index:0;opacity:.82;transition:opacity 1s ease;pointer-events:none;background:#000;filter:saturate(.8) brightness(.72) contrast(1.08)}
+.hero-bg-video.is-live{opacity:.95}
 main:not(.ag-page) .hero.vid-live::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,#000 0%,rgba(0,0,0,.86) 28%,rgba(0,0,0,.45) 55%,rgba(0,0,0,.18) 100%),linear-gradient(0deg,#000 0%,transparent 22%)}
 @media (max-width:700px){.hero-bg-video{object-position:60% center;filter:saturate(.7) brightness(.55) contrast(1.08)}}
+
+/* Social links: icon-only, quiet premium treatment */
+.azf-main{grid-template-columns:minmax(210px,1.55fr) repeat(3,minmax(100px,.75fr)) minmax(190px,.8fr);gap:clamp(16px,2.5vw,28px)}
+.azf-col.azf-social{min-width:0}
+.azf-col.azf-social .azf-social-links{display:flex;align-items:center;justify-content:flex-start;flex-wrap:nowrap;gap:15px;white-space:nowrap}
+.azf-col.azf-social a.azf-social-link{width:22px;height:24px;min-width:22px;flex:0 0 22px;display:inline-flex;align-items:center;justify-content:center;padding:0;border:0;border-radius:0;background:transparent;color:rgba(255,255,255,.76);font-size:0;line-height:1;text-decoration:none;box-shadow:none;opacity:.9;transition:transform .2s ease,color .2s ease,opacity .2s ease}
+.azf-col.azf-social a.azf-social-link svg{width:19px;height:19px;display:block;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.azf-col.azf-social a.azf-social-link svg path[fill="currentColor"]{fill:currentColor;stroke:none}
+.azf-col.azf-social a.azf-social-link svg .azf-social-play{fill:currentColor;stroke:none}
+.azf-col.azf-social a.azf-social-link:hover,.azf-col.azf-social a.azf-social-link:focus-visible{transform:translateY(-2px);color:#fff;opacity:1;background:transparent;box-shadow:none;outline:none}
+.azf-col.azf-social a.azf-social-link:focus-visible{outline:1px solid rgba(255,255,255,.65);outline-offset:5px}
+@media(max-width:1050px){.azf-main{grid-template-columns:minmax(180px,1.2fr) repeat(3,minmax(100px,.8fr));gap:20px}.azf-social{grid-column:1/-1}}
+@media(max-width:700px){.azf-main{grid-template-columns:1fr 1fr;gap:28px 20px}.azf-brand{grid-column:1/-1}.azf-social{grid-column:1/-1}.azf-col.azf-social .azf-social-links{gap:16px}.azf-col.azf-social a.azf-social-link{width:22px;height:24px;min-width:22px;flex-basis:22px}.azf-col.azf-social a.azf-social-link svg{width:19px;height:19px}}
+@media(max-width:360px){.azf-col.azf-social .azf-social-links{gap:14px}}
+@media(prefers-reduced-motion:reduce){.azf-col.azf-social a.azf-social-link{transition:none}}
+
 </style>
 </head>
 <body>
@@ -360,12 +371,12 @@ main:not(.ag-page) .hero.vid-live::before{content:"";position:absolute;inset:0;z
 <div class="nav-main"><a href="./index.html">Home</a><a href="./games.html">Games</a><a href="./simulators.html" aria-current="page">Simulators</a><a href="./immersive.html">Immersive</a><a href="./watch.html">Watch</a></div>
 </nav></div></header>
 <main id="top" class="ag-page" tabindex="-1">
-<section class="hero" aria-labelledby="hero-title"><video class="hero-bg-video" data-src="./assets/video/simulators-hero.mp4" muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1" disablepictureinpicture></video><canvas class="hero-canvas" aria-hidden="true"></canvas>
-<div class="hero-inner"><p class="eyebrow">AZRYON PLAY / SIMULATORS</p><h1 class="hero-title" id="hero-title">Real physics.<span>Real science.</span></h1><p class="hero-subtitle">Fly, orbit and explore with simulations built on real science.<br class="hero-desktop-break"> Learn by doing.</p><div class="hero-bottom"><a class="text-link" href="#games">Explore simulators <span aria-hidden="true">→</span></a></div></div>
+<section class="hero" aria-labelledby="hero-title"><video class="hero-bg-video" poster="https://images.pexels.com/videos/30944958/ufo-extraterrestrial-science-fiction-30944958.jpeg?auto=compress&dpr=1&h=750&w=1260" data-src="https://videos.pexels.com/video-files/30944958/13231527_3840_2160_24fps.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video>
+<div class="hero-inner"><p class="eyebrow">AZRYON PLAY / SIMULATORS</p><h1 class="hero-title" id="hero-title">Real physics.<span>Real science.</span></h1><p class="hero-subtitle">Fly, orbit and explore with simulations built on real science.<br class="hero-desktop-break"> Learn by doing.</p><div class="hero-bottom"><a class="text-link" href="#simulators">Explore simulators <span aria-hidden="true">→</span></a></div></div>
 <span class="hero-caption" aria-hidden="true">ROCKETS / SPACE STATIONS / PHYSICS / TELESCOPES</span></section>
 <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>Rockets</span><i></i><span>Space stations</span><i></i><span>Physics</span><i></i><span>Telescopes</span><i></i><span>Rockets</span><i></i><span>Space stations</span><i></i><span>Physics</span><i></i><span>Telescopes</span><i></i><span>Rockets</span><i></i><span>Space stations</span><i></i><span>Physics</span><i></i><span>Telescopes</span><i></i><span>Rockets</span><i></i><span>Space stations</span><i></i><span>Physics</span><i></i><span>Telescopes</span><i></i></div></div>
-<section class="section" id="games" aria-labelledby="games-title">
-<div class="section-head reveal"><div><p class="section-kicker">The collection / Simulators</p><h2 id="games-title">Learn by<br><span>flying it.</span></h2></div><p class="section-intro">Simulators where the physics is real. One is ready to fly today, more are on the way.</p></div>
+<section class="section" id="simulators" aria-labelledby="games-title">
+<div class="section-head reveal"><div><p class="section-kicker">Simulators</p><h2 id="games-title">Learn by<br><span>flying it.</span></h2></div><p class="section-intro">Simulators where the physics is real. One is ready to fly today, more are on the way.</p></div>
 <div class="library-toolbar"><span class="collection-count">01 AVAILABLE / 03 COMING SOON</span></div>
 <div class="game-grid " id="game-grid"><article class="game-card reveal"><div class="game-art"><img width="1500" height="844" src="./assets/azryon-games/orbital-descent.webp" alt="Rocket lifting off above Earth toward orbit" loading="lazy" decoding="async"><span class="game-number">01</span><span class="play-cue" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z"/></svg></span></div><div class="game-content"><div class="game-card-topline"><span class="game-type">Flight simulation</span><span class="game-platform">3D SIMULATOR</span></div><h3>Orbital Descent</h3><p>Take command of a spaceflight mission, from rocket launch and orbital flight to a controlled descent.</p><div class="game-card-bottom"><a class="play-link" href="https://azryongames.github.io/OrbitalDescent/" target="_blank" rel="noopener noreferrer" aria-label="Play Orbital Descent" data-game-name="Orbital Descent" data-game-url="https://azryongames.github.io/OrbitalDescent/">Play now <span aria-hidden="true">↗</span></a></div></div></article><article class="game-card reveal"><div class="game-art soon-art"><span class="game-number">02</span></div><div class="game-content"><div class="game-card-topline"><span class="game-type">Space stations</span><span class="game-platform">COMING SOON</span></div><h3>Solar System Explorer</h3><p>In development. Coming soon.</p><div class="game-card-bottom"><span class="soon-pill">Coming soon</span></div></div></article><article class="game-card reveal"><div class="game-art soon-art"><span class="game-number">03</span></div><div class="game-content"><div class="game-card-topline"><span class="game-type">Physics</span><span class="game-platform">COMING SOON</span></div><h3>Gravity Sandbox</h3><p>In development. Coming soon.</p><div class="game-card-bottom"><span class="soon-pill">Coming soon</span></div></div></article><article class="game-card reveal"><div class="game-art soon-art"><span class="game-number">04</span></div><div class="game-content"><div class="game-card-topline"><span class="game-type">Telescopes</span><span class="game-platform">COMING SOON</span></div><h3>Telescope Simulator</h3><p>In development. Coming soon.</p><div class="game-card-bottom"><span class="soon-pill">Coming soon</span></div></div></article></div></section>
 <section class="world" id="about" aria-labelledby="about-title"><div class="world-inner"><div class="world-top"><div class="reveal"><p class="world-label">A world by AZRYON</p><h2 id="about-title">Think beyond.<br><span>Build forward.</span></h2></div><div class="world-copy reveal"><p>Azryon Play is part of AZRYON, a group working across Space, Super Intelligence, Robotics and Investments.</p><a class="world-cta" href="https://azryon.com/" target="_blank" rel="noopener">Discover AZRYON <span aria-hidden="true">↗</span></a></div></div></div></section>
@@ -377,7 +388,7 @@ main:not(.ag-page) .hero.vid-live::before{content:"";position:absolute;inset:0;z
 <div class="azf-brand"><a href="./simulators.html" aria-label="AZRYON SIMULATORS home"><img src="./assets/azryon-simulators-logo.png" alt="AZRYON SIMULATORS" loading="lazy" width="1400" height="275"/></a><p>PART OF AZRYON PLAY</p></div>
 <nav class="azf-col" aria-label="Explore"><h2>Explore</h2><ul><li><a href="./index.html">Home</a></li><li><a href="./games.html">Games</a></li><li><a href="./simulators.html" aria-current="page">Simulators</a></li><li><a href="./immersive.html">Immersive</a></li><li><a href="./watch.html">Watch</a></li></ul></nav>
 <nav class="azf-col" aria-label="Azryon Play"><h2>Play</h2><ul><li><a href="./community.html">Community</a></li><li><a href="./about.html">About</a></li><li><a href="./faq.html">FAQ</a></li></ul></nav>
-<nav class="azf-col" aria-label="AZRYON"><h2>AZRYON</h2><ul><li><a href="https://azryon.com/" rel="noopener">azryon.com <span aria-hidden="true">↗</span></a></li><li><a href="mailto:contact@azryon.com">contact@azryon.com</a></li></ul></nav>
+<nav class="azf-col" aria-label="AZRYON"><h2>AZRYON</h2><ul><li><a href="https://azryon.com/" rel="noopener">azryon.com <span aria-hidden="true">↗</span></a></li><li><a href="mailto:contact@azryon.com">contact@azryon.com</a></li></ul></nav> <nav class="azf-col azf-social" aria-label="Follow Azryon Play"><h2>Follow</h2><div class="azf-social-links"><a class="azf-social-link" href="https://www.facebook.com/AzryonPlay/" target="_blank" rel="noopener noreferrer" aria-label="Azryon Play on Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.6V4c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2V10H7.5v3h2.7v8h3.3Z"/></svg></a><a class="azf-social-link" href="https://www.instagram.com/azryonplay/" target="_blank" rel="noopener noreferrer" aria-label="Azryon Play on Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.7" r=".9" fill="currentColor" stroke="none"/></svg></a><a class="azf-social-link" href="https://www.youtube.com/@AzryonPlay" target="_blank" rel="noopener noreferrer" aria-label="Azryon Play on YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 7.5a2.8 2.8 0 0 0-2-2C17.3 5 12 5 12 5s-5.3 0-7 .5a2.8 2.8 0 0 0-2 2A29 29 0 0 0 2.5 12a29 29 0 0 0 .5 4.5 2.8 2.8 0 0 0 2 2c1.7.5 7 .5 7 .5s5.3 0 7-.5a2.8 2.8 0 0 0 2-2A29 29 0 0 0 21.5 12a29 29 0 0 0-.5-4.5Z"/><path class="azf-social-play" d="m10 9 5 3-5 3z"/></svg></a><a class="azf-social-link" href="https://www.tiktok.com/@azryonplay" target="_blank" rel="noopener noreferrer" aria-label="Azryon Play on TikTok" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.2 3v11.1a4.1 4.1 0 1 1-3.5-4.1v3.1a1.2 1.2 0 1 0 .5 1V3h3Z"/><path d="M14.2 3c.3 2.5 1.7 4 4.3 4.2v3a8 8 0 0 1-4.3-1.5"/></svg></a><a class="azf-social-link" href="https://x.com/AzryonPlay" target="_blank" rel="noopener noreferrer" aria-label="Azryon Play on X" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.9 1.2h3.7l-8.1 9.2L24 22.8h-7.4l-5.8-7.6-6.6 7.6H.5l8.6-9.8L0 1.2h7.6l5.2 6.9 6.1-6.9Zm-1.3 19.7h2L6.5 3H4.3l13.3 17.9Z"/></svg></a></div></nav>
 </div>
 <div class="azf-bottom"><span>© <span id="year">2026</span> AZRYON LLC. ALL RIGHTS RESERVED.</span><span>THINK BEYOND. BUILD FORWARD.</span></div>
 <nav class="azf-legal" aria-label="Legal and privacy"><a href="./privacy-policy.html">Privacy Policy</a><a href="./terms.html">Terms of Use</a><a href="./cookie-policy.html">Cookie Policy</a><button type="button" data-az-cookie-settings>Cookie Settings</button></nav>
@@ -447,37 +458,100 @@ document.getElementById('year').textContent=new Date().getFullYear();
   else items.forEach(i=>i.classList.add('is-visible'));
 })();
 </script>
-<script>/* Simulators hero: orbital mechanics, bodies on tilted orbits with trails and a transfer-orbit spacecraft. Pure canvas, no assets or licences. Pauses off-screen/hidden, static when reduced-motion. */
-(function(){
-var cv=document.querySelector('.hero-canvas');if(!cv)return;
-var cx=cv.getContext('2d'),W,H,dpr,run=false,raf,t0=performance.now(),S={},reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-function size(){dpr=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);init()}
-function init(){S.u=Math.min(W,H)/800;S.cxp=W<700?W*.62:W*.68;S.cyp=H*.5;}
-function draw(t){cx.clearRect(0,0,W,H);var m=W<700?.6:1;var u=S.u,X=S.cxp,Y=S.cyp,tilt=-.32,q=.38,A=[95,160,235,330,445],w=[.55,.36,.24,.16,.11],i,k,g;
-g=cx.createRadialGradient(X,Y,0,X,Y,120*u);g.addColorStop(0,'rgba(255,255,255,'+.85*m+')');g.addColorStop(.18,'rgba(210,225,255,'+.22*m+')');g.addColorStop(1,'rgba(0,0,0,0)');cx.fillStyle=g;cx.beginPath();cx.arc(X,Y,120*u,0,7);cx.fill();
-cx.lineWidth=1;
-for(i=0;i<A.length;i++){var a=A[i]*u;cx.strokeStyle='rgba(255,255,255,'+.10*m+')';cx.beginPath();cx.ellipse(X,Y,a,a*q,tilt,0,7);cx.stroke();
- var th=t*w[i]+i*1.7;for(k=0;k<28;k++){var p=th-k*.035,px=a*Math.cos(p),py=a*q*Math.sin(p),x=X+px*Math.cos(tilt)-py*Math.sin(tilt),y=Y+px*Math.sin(tilt)+py*Math.cos(tilt);cx.fillStyle='rgba(255,255,255,'+(.5*m*(1-k/28))+')';cx.beginPath();cx.arc(x,y,(k?1.1:2.6+i*.4)*(k?1:u+.3),0,7);cx.fill()}}
-var r1=A[1]*u,r3=A[3]*u,aa=(r1+r3)/2,c=(r3-r1)/2,bb=Math.sqrt(aa*aa-c*c)*q,x0=-c,ca=Math.cos(tilt),sa=Math.sin(tilt);
-cx.save();cx.setLineDash([4,7]);cx.strokeStyle='rgba(255,255,255,'+.22*m+')';cx.beginPath();cx.ellipse(X+x0*ca,Y+x0*sa,aa,bb,tilt,0,7);cx.stroke();cx.restore();
-var E=t*.42,sx=x0+aa*Math.cos(E),sy=bb*Math.sin(E),qx=X+sx*ca-sy*sa,qy=Y+sx*sa+sy*ca;
-cx.fillStyle='rgba(255,255,255,'+.95*m+')';cx.beginPath();cx.arc(qx,qy,3.2,0,7);cx.fill();cx.strokeStyle='rgba(255,255,255,'+.35*m+')';cx.beginPath();cx.arc(qx,qy,9+2*Math.sin(t*3),0,7);cx.stroke();}
-function frame(n){draw((n-t0)/1000);if(run&&!reduce)raf=requestAnimationFrame(frame)}
-function start(){if(run)return;run=true;raf=requestAnimationFrame(frame)}
-function stop(){run=false;cancelAnimationFrame(raf)}
-addEventListener('resize',function(){size();draw(0)});
-if('IntersectionObserver' in window)new IntersectionObserver(function(e){e[0].isIntersecting&&!document.hidden?start():stop()}).observe(cv);else start();
-document.addEventListener('visibilitychange',function(){document.hidden?stop():start()});
-size();draw(0);if(!reduce)start();
+
+<script>/* Single-layer hero video: reveal only after playback has started and a video frame is ready. */
+(function () {
+  var video = document.querySelector('.hero-bg-video');
+  if (!video) return;
+
+  var hero = video.closest('.hero');
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var saveData = navigator.connection && navigator.connection.saveData;
+  if (!hero) {
+    video.remove();
+    return;
+  }
+  if (reduceMotion || saveData) {
+    video.classList.add('is-poster-only');
+    return;
+  }
+
+  var sourceAttached = false;
+  var heroInView = true;
+  var videoVisible = false;
+
+  video.muted = true;
+  video.defaultMuted = true;
+  video.playsInline = true;
+  video.setAttribute('muted', '');
+
+  function revealVideo() {
+    if (videoVisible || video.paused || video.readyState < 2) return;
+    videoVisible = true;
+    video.classList.add('is-live');
+    hero.classList.add('vid-live');
+  }
+
+  function onPlaying() {
+    if (typeof video.requestVideoFrameCallback === 'function') {
+      video.requestVideoFrameCallback(function () {
+        if (!video.paused) revealVideo();
+      });
+    } else {
+      requestAnimationFrame(function () {
+        requestAnimationFrame(revealVideo);
+      });
+    }
+  }
+
+  function startVideo() {
+    if (!heroInView || document.hidden || video.dataset.failed === 'true') return;
+
+    if (!sourceAttached) {
+      var source = video.getAttribute('data-src');
+      if (!source) return;
+      sourceAttached = true;
+      video.preload = 'auto';
+      video.src = source;
+      video.load();
+    }
+
+    var playback = video.play();
+    if (playback && typeof playback.catch === 'function') {
+      playback.catch(function () {
+        /* Keep the dark hero fallback visible if autoplay is unavailable. */
+      });
+    }
+  }
+
+  video.addEventListener('playing', onPlaying);
+  video.addEventListener('error', function () {
+    video.dataset.failed = 'true';
+    video.classList.remove('is-live');
+    hero.classList.remove('vid-live');
+    video.pause();
+    video.removeAttribute('src');
+    video.load();
+    /* Keep the matching still poster as the graceful fallback. */
+  }, { once: true });
+
+  if ('IntersectionObserver' in window) {
+    var observer = new IntersectionObserver(function (entries) {
+      var entry = entries[0];
+      heroInView = !!entry && entry.isIntersecting;
+      if (heroInView) startVideo();
+      else video.pause();
+    }, { threshold: 0.02 });
+    observer.observe(hero);
+  } else {
+    startVideo();
+  }
+
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) video.pause();
+    else startVideo();
+  });
 })();
-</script>
-<script>/* Hero background video: loads only if the MP4 exists; otherwise the canvas animation stays. */
-(function(){var v=document.querySelector('.hero-bg-video');if(!v)return;var hero=v.closest('.hero'),cv=hero&&hero.querySelector('.hero-canvas');
-if(matchMedia('(prefers-reduced-motion: reduce)').matches||(navigator.connection&&navigator.connection.saveData)){v.remove();return}
-v.muted=true;v.addEventListener('error',function(){v.remove()});
-v.addEventListener('canplay',function(){v.classList.add('is-live');hero.classList.add('vid-live');setTimeout(function(){if(cv)cv.style.display='none'},900);var p=v.play();if(p&&p.catch)p.catch(function(){})},{once:true});
-if('IntersectionObserver' in window)new IntersectionObserver(function(e){if(!v.isConnected||!v.classList.contains('is-live'))return;if(e[0].isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause()}).observe(hero);
-v.src=v.dataset.src;v.load()})();
 </script>
 </body>
 </html>

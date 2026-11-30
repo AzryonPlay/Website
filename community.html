@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <meta name="theme-color" content="#000000"/>
 <meta name="color-scheme" content="dark"/>
-<title>Community | Azryon Play</title>
+<title>Community - Azryon Play</title>
 <meta name="description" content="Azryon Play Community: meet other players, share feedback and hear about new games, simulators and films."/>
 <link rel="canonical" href="https://play.azryon.com/community.html"/>
 <meta property="og:type" content="website"/><meta property="og:site_name" content="Azryon Play"/><meta property="og:title" content="Community | Azryon Play"/><meta property="og:description" content="Azryon Play Community: meet other players, share feedback and hear about new games, simulators and films."/><meta property="og:image" content="https://play.azryon.com/og-image.png"/>
@@ -354,6 +354,22 @@ body.kids-mode [data-discord],body.kids-mode a[target="_blank"],body.kids-mode f
 @keyframes cmPulse{0%,100%{opacity:.25}50%{opacity:.95}}
 @media (prefers-reduced-motion:reduce){.cm-net-svg .n{animation:none;opacity:.6}}
 @media (max-width:700px){.cm-net{opacity:.55}}
+
+/* Social links: icon-only, quiet premium treatment */
+.azf-main{grid-template-columns:minmax(210px,1.55fr) repeat(3,minmax(100px,.75fr)) minmax(190px,.8fr);gap:clamp(16px,2.5vw,28px)}
+.azf-col.azf-social{min-width:0}
+.azf-col.azf-social .azf-social-links{display:flex;align-items:center;justify-content:flex-start;flex-wrap:nowrap;gap:15px;white-space:nowrap}
+.azf-col.azf-social a.azf-social-link{width:22px;height:24px;min-width:22px;flex:0 0 22px;display:inline-flex;align-items:center;justify-content:center;padding:0;border:0;border-radius:0;background:transparent;color:rgba(255,255,255,.76);font-size:0;line-height:1;text-decoration:none;box-shadow:none;opacity:.9;transition:transform .2s ease,color .2s ease,opacity .2s ease}
+.azf-col.azf-social a.azf-social-link svg{width:19px;height:19px;display:block;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.azf-col.azf-social a.azf-social-link svg path[fill="currentColor"]{fill:currentColor;stroke:none}
+.azf-col.azf-social a.azf-social-link svg .azf-social-play{fill:currentColor;stroke:none}
+.azf-col.azf-social a.azf-social-link:hover,.azf-col.azf-social a.azf-social-link:focus-visible{transform:translateY(-2px);color:#fff;opacity:1;background:transparent;box-shadow:none;outline:none}
+.azf-col.azf-social a.azf-social-link:focus-visible{outline:1px solid rgba(255,255,255,.65);outline-offset:5px}
+@media(max-width:1050px){.azf-main{grid-template-columns:minmax(180px,1.2fr) repeat(3,minmax(100px,.8fr));gap:20px}.azf-social{grid-column:1/-1}}
+@media(max-width:700px){.azf-main{grid-template-columns:1fr 1fr;gap:28px 20px}.azf-brand{grid-column:1/-1}.azf-social{grid-column:1/-1}.azf-col.azf-social .azf-social-links{gap:16px}.azf-col.azf-social a.azf-social-link{width:22px;height:24px;min-width:22px;flex-basis:22px}.azf-col.azf-social a.azf-social-link svg{width:19px;height:19px}}
+@media(max-width:360px){.azf-col.azf-social .azf-social-links{gap:14px}}
+@media(prefers-reduced-motion:reduce){.azf-col.azf-social a.azf-social-link{transition:none}}
+
 </style>
 </head>
 <body>
@@ -383,7 +399,7 @@ body.kids-mode [data-discord],body.kids-mode a[target="_blank"],body.kids-mode f
 <div class="azf-brand"><a href="./index.html" aria-label="AZRYON PLAY home"><img src="./assets/azryon-play-logo.png" alt="AZRYON PLAY" loading="lazy" width="1400" height="275"/></a><p>PLAY · SPACE · SCIENCE · TECHNOLOGY</p></div>
 <nav class="azf-col" aria-label="Explore"><h2>Explore</h2><ul><li><a href="./index.html">Home</a></li><li><a href="./games.html">Games</a></li><li><a href="./simulators.html">Simulators</a></li><li><a href="./immersive.html">Immersive</a></li><li><a href="./watch.html">Watch</a></li></ul></nav>
 <nav class="azf-col" aria-label="Azryon Play"><h2>Play</h2><ul><li><a href="./community.html" aria-current="page">Community</a></li><li><a href="./about.html">About</a></li><li><a href="./faq.html">FAQ</a></li></ul></nav>
-<nav class="azf-col" aria-label="AZRYON"><h2>AZRYON</h2><ul><li><a href="https://azryon.com/" rel="noopener">azryon.com <span aria-hidden="true">↗</span></a></li><li><a href="mailto:contact@azryon.com">contact@azryon.com</a></li></ul></nav>
+<nav class="azf-col" aria-label="AZRYON"><h2>AZRYON</h2><ul><li><a href="https://azryon.com/" rel="noopener">azryon.com <span aria-hidden="true">↗</span></a></li><li><a href="mailto:contact@azryon.com">contact@azryon.com</a></li></ul></nav> <nav class="azf-col azf-social" aria-label="Follow Azryon Play"><h2>Follow</h2><div class="azf-social-links"><a class="azf-social-link" href="https://www.facebook.com/AzryonPlay/" target="_blank" rel="noopener noreferrer" aria-label="Azryon Play on Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.6V4c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2V10H7.5v3h2.7v8h3.3Z"/></svg></a><a class="azf-social-link" href="https://www.instagram.com/azryonplay/" target="_blank" rel="noopener noreferrer" aria-label="Azryon Play on Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.7" r=".9" fill="currentColor" stroke="none"/></svg></a><a class="azf-social-link" href="https://www.youtube.com/@AzryonPlay" target="_blank" rel="noopener noreferrer" aria-label="Azryon Play on YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 7.5a2.8 2.8 0 0 0-2-2C17.3 5 12 5 12 5s-5.3 0-7 .5a2.8 2.8 0 0 0-2 2A29 29 0 0 0 2.5 12a29 29 0 0 0 .5 4.5 2.8 2.8 0 0 0 2 2c1.7.5 7 .5 7 .5s5.3 0 7-.5a2.8 2.8 0 0 0 2-2A29 29 0 0 0 21.5 12a29 29 0 0 0-.5-4.5Z"/><path class="azf-social-play" d="m10 9 5 3-5 3z"/></svg></a><a class="azf-social-link" href="https://www.tiktok.com/@azryonplay" target="_blank" rel="noopener noreferrer" aria-label="Azryon Play on TikTok" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.2 3v11.1a4.1 4.1 0 1 1-3.5-4.1v3.1a1.2 1.2 0 1 0 .5 1V3h3Z"/><path d="M14.2 3c.3 2.5 1.7 4 4.3 4.2v3a8 8 0 0 1-4.3-1.5"/></svg></a><a class="azf-social-link" href="https://x.com/AzryonPlay" target="_blank" rel="noopener noreferrer" aria-label="Azryon Play on X" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.9 1.2h3.7l-8.1 9.2L24 22.8h-7.4l-5.8-7.6-6.6 7.6H.5l8.6-9.8L0 1.2h7.6l5.2 6.9 6.1-6.9Zm-1.3 19.7h2L6.5 3H4.3l13.3 17.9Z"/></svg></a></div></nav>
 </div>
 <div class="azf-bottom"><span>© <span id="year">2026</span> AZRYON LLC. ALL RIGHTS RESERVED.</span><span>THINK BEYOND. BUILD FORWARD.</span></div>
 <nav class="azf-legal" aria-label="Legal and privacy"><a href="./privacy-policy.html">Privacy Policy</a><a href="./terms.html">Terms of Use</a><a href="./cookie-policy.html">Cookie Policy</a><button type="button" data-az-cookie-settings>Cookie Settings</button></nav>
